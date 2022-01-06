@@ -1533,6 +1533,9 @@ This is the speedtest your ISP is most likely to believe. They're not entirely w
 
 ## UniFi
 
+* [AP comparison](https://www.ui.com/wi-fi#compare)
+* [Wi-Fi Speed Tests — 11 UniFi APs Compared](https://evanmccann.net/blog/2021/9/unifi-speed-tests)
+
 ### Controller
 
 * [Transition from MongoDB](https://community.ui.com/user/di3/f30234be-4be5-45e5-abf9-a4c2320f7080) in version 5.13.x
