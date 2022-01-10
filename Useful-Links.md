@@ -734,6 +734,10 @@ How to create and start a service: see [Steps 10 - 14](https://www.reddit.com/r/
 
 `$ zpool status -v ZPoolName`
 
+# iMessage
+
+[Why Apple’s iMessage Is Winning: Teens Dread the Green Text Bubble](https://www.wsj.com/articles/why-apples-imessage-is-winning-teens-dread-the-green-text-bubble-11641618009)
+
 # initramfs
 
 Recreate initramfs: `update-initramfs -u -k all`
