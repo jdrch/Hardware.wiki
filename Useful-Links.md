@@ -332,13 +332,17 @@ Should be performed monthly. Put the following in the [root crontab](https://git
 
 [Average New-Vehicle Prices Continue to Surpass $40,000, Up More Than 5% in January 2021, According to Kelley Blue Book](https://mediaroom.kbb.com/2021-02-15-Average-New-Vehicle-Prices-Continue-to-Surpass-40-000-Up-More-Than-5-in-January-2021-According-to-Kelley-Blue-Book)
 
-# `chkrootkit`
+# Certificates
 
-[`INFECTED: Possible Malicious Linux.Xor.DDoS installed` false positive occurs whenever there is an executable in /tmp](https://www.linuxquestions.org/questions/slackware-14/possible-infection-chrootkit-reports-linux-xor-ddos-4175605450/#post5707549)
+[Everything you should know about certificates and PKI but are too afraid to ask](https://smallstep.com/blog/everything-pki/)
 
 # CGNAT
 
 [How to check if the ISP uses Carrier-grade NAT (CGN)](https://www.remoterig.com/wp/?page_id=3494)
+
+# `chkrootkit`
+
+[`INFECTED: Possible Malicious Linux.Xor.DDoS installed` false positive occurs whenever there is an executable in /tmp](https://www.linuxquestions.org/questions/slackware-14/possible-infection-chrootkit-reports-linux-xor-ddos-4175605450/#post5707549)
 
 # `clamav`
 
