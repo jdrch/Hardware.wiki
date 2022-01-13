@@ -221,6 +221,14 @@ If you don't need 1:1 display mode or controls on the front bezel, get the [VP27
 
 [StarTech HDD Docking Stations](https://www.startech.com/HDD/Docking/?filter_IOINTERFACE=USB+3.1+Gen+2)
 
+# Generators
+
+## Portable
+
+### Inverter
+
+[DuroMax XP9000iH 9000-Watt 459cc Dual Fuel Digital Inverter Hybrid Portable Generator with CO Alert](https://www.duromaxpower.com/collections/digital-inverters/products/xp9000ih#!)
+
 # Green Screens
 
 * [Arozzi Green Screen](https://arozzi.com/product/green-screen/)
