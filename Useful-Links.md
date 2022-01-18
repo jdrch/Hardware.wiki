@@ -607,6 +607,10 @@ This is the easiest method, but it is conservative and therefore may unrealistic
 * [Seagate CMR and SMR Hard Drives](https://www.seagate.com/internal-hard-drives/cmr-smr-list/)
 * [WD Internal Client SMR HDDs](https://blog.westerndigital.com/wp-content/uploads/2020/04/2020_04_22_WD_SMR_SKUs_1Slide.pdf) (PDF warning)
 
+# HDHomeRun
+
+[How to fix the HDHomeRun app getting stuck on the Recorded screen or being unable to find any tuners](https://dev.to/jdrch/how-to-fix-the-hdhomerun-app-getting-stuck-on-the-recorded-screen-or-being-unable-to-find-any-tuners-1p2j)
+
 # HDR
 
 [VESA DisplayHDR Certified Products](https://displayhdr.org/certified-products/)
