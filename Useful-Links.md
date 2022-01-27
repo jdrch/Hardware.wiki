@@ -510,6 +510,10 @@ If there is no junction box in step 1, then detach the wall plates from the wall
 * [Free-Floating FEA Models](https://www.digitalengineering247.com/article/free-floating-fea-models)
 * [The Forbidden Simulation Riff](https://read.nxtbook.com/peerless_media/digital_engineering/march_2020/the_forbidden_simulation_riff.html) (Or how to set up fixed boundary conditions properly)
 
+# Finite Element Modeling (FEM)
+
+[FEM vs. FVM](https://www.comsol.com/blogs/fem-vs-fvm/) - A comparison of both methods for CFD applications
+
 # Firefox
 
 * [Firefox uses more RAM on FreeBSD than Linux because mozjemalloc (a heavily modified version of jemalloc) hasn't been ported to FreeBSD](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=244879#c1)
