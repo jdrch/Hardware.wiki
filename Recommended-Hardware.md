@@ -526,16 +526,16 @@ The following combinations might bottleneck the connected disks and should be av
 
 ### SATA
 
-Unless you're using the SSD in an extremely write-heavy application (e.g. as an array cache drive) or need > 2 TB of capacity, get the Crucial MX500.
-
 #### Performance & endurance
 
-* [Samsung SSD 860 EVO 2.5" SATA III](https://www.samsung.com/us/computing/memory-storage/solid-state-drives/ssd-860-evo-2-5--sata-iii-2tb-mz-76e2t0b-am/)
-* [Samsung SSD 860 PRO 2.5" SATA III](https://www.samsung.com/us/computing/memory-storage/solid-state-drives/ssd-860-pro-2-5--sata-iii-2tb-mz-76p2t0bw/)
+* [Samsung 870 EVO SATA 2.5" SSD](https://www.samsung.com/us/computing/memory-storage/solid-state-drives/870-evo-sata-2-5-ssd-2tb-mz-77e2t0b-am/)
+* [Western Digital Blue™ SATA SSD 2.5”/7mm cased](https://www.westerndigital.com/products/internal-drives/wd-blue-sata-2-5-ssd)
 
 #### Value
 
-[Crucial MX500 3D NAND SATA 2.5" 7mm (with 9.5mm adapter) Internal SSD](https://www.crucial.com/usa/en/ct2000mx500ssd1)
+~~[Crucial MX500 3D NAND SATA 2.5" 7mm (with 9.5mm adapter) Internal SSD](https://www.crucial.com/usa/en/ct2000mx500ssd1)~~
+
+Just buy Samsung or Western Digital. Crucial SSDs' low endurance results in *MUCH* lower life than the SSDs from the former brands, and other brands' BOMs aren't as stable or trustworthy.
 
 ### NVMe
 
