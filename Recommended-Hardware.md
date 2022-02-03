@@ -110,6 +110,10 @@ These recommendations are primarily storage oriented.
 
 [Ideal Automatic Circuit Identifier w/Digital Receiver & GFCI Receptacle](https://www.idealind.com/shop/index.php/product-type/testers/circuit-breaker-finder/61-534.html)
 
+# Collators
+
+[Lee Products FlexiFile® Expandable Collator/Organizer](https://leeproducts.com/product/flexifile-expandable-collator-organizer/)
+
 # Computers
 
 ## Specifications
