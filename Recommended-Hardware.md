@@ -586,7 +586,6 @@ The only 2 reliable brands are SanDisk & Kingston.
 
 [SanDisk Ultra® Dual Drive Luxe USB Type-C™ Flash Drive](https://shop.westerndigital.com/products/usb-flash-drives/sandisk-ultra-dual-drive-luxe-usb-3-1-type-c#SDDDC4-032G-A46)
 
-
 # Streaming Player
 
 [Roku Ultra](https://www.roku.com/products/roku-ultra)
@@ -598,6 +597,12 @@ The only 2 reliable brands are SanDisk & Kingston.
 # Toolkits
 
 [iFixit Pro Tech Toolkit](https://www.ifixit.com/Store/Tools/Pro-Tech-Toolkit/IF145-307)
+
+# Trimmers
+
+## Ear and Nose Hair
+
+[Panasonic Ear and Nose Hair Trimmer GN70K - Wet/Dry and Vacuum](https://shop.panasonic.com/personal-care/shavers-and-trimmers/body-groomers/er-gn70-k)
 
 # UPS
 
