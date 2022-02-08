@@ -1266,6 +1266,10 @@ Run:
 * How to run an executable
   * `./ExecutableFileName`
 
+# Prepping
+
+[Disaster planning for regular folks](https://lcamtuf.coredump.cx/prep/index-old.shtml)
+
 # Privacy
 
 [Mozilla Privacy Buying Guide](https://foundation.mozilla.org/en/privacynotincluded/)
