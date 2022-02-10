@@ -1161,8 +1161,9 @@ Needs the following line:
 
 # Open Source
 
-* [Open source licenses: What, which, and why](https://arstechnica.com/gadgets/2020/02/how-to-choose-an-open-source-license)
 * [List of Open Source Initiative approved licenses](https://opensource.org/licenses/alphabetical)
+* [Open source licenses: What, which, and why](https://arstechnica.com/gadgets/2020/02/how-to-choose-an-open-source-license)
+* [Open source support difficulty](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1004111#31)
 
 # OpenRC
 
