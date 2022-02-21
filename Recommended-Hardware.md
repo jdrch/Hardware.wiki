@@ -225,6 +225,12 @@ If you don't need 1:1 display mode or controls on the front bezel, get the [VP27
 
 [StarTech HDD Docking Stations](https://www.startech.com/HDD/Docking/?filter_IOINTERFACE=USB+3.1+Gen+2)
 
+# Freezers
+
+## Chest
+
+[Frigidaire 14.8 Cu. Ft. Chest Freezer FFCL1542AW](https://www.frigidaire.com/Kitchen-Appliances/Freezers/Chest-Freezer/FFCL1542AW/)
+
 # Generators
 
 ## Portable
