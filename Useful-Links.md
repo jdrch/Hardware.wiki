@@ -1543,7 +1543,9 @@ This is the speedtest your ISP is most likely to believe. They're not entirely w
 
 # Todoist 
 
-[Set a recurring due date](https://todoist.com/help/articles/set-a-recurring-due-date)
+* [Set a recurring due date](https://todoist.com/help/articles/set-a-recurring-due-date)
+* [How to format your CSV file so you can import it into Todoist](https://todoist.com/help/articles/how-to-format-your-csv-file-so-you-can-import-it-into-todoist)
+* [Importing or exporting project templates](https://todoist.com/help/articles/importing-or-exporting-project-templates)
 
 # TPM
 
