@@ -1500,7 +1500,8 @@ This is the speedtest your ISP is most likely to believe. They're not entirely w
 
 # Structured Cabling
 
-[When you need plenum cable](https://www.reddit.com/r/homelab/comments/ejkrrq/using_solid_core_cat6_cable_with_ip_security/fczrxbs/)
+* [Why and When To Use Plenum Rated (CMP) Cable](https://www.waveform.com/a/b/guides/plenum-cable-why-and-when)
+* [When you need plenum cable](https://www.reddit.com/r/homelab/comments/ejkrrq/using_solid_core_cat6_cable_with_ip_security/fczrxbs/)
 
 # `sudo`
 
