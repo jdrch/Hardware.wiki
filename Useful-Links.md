@@ -1563,15 +1563,17 @@ Any task that, if not accomplished, will, at the least:
 ### Priority 1
 
 * cost more money than if accomplished
-* result in missed deadline at work
+* result in 
+  * missed deadline at work
+  * data loss
+  * service interruption
+  * membership loss
+  * security compromise
 * severely damage relationship with any of
   * family member
   * friend
   * close professional contact
 * negatively impact physical health
-* result in data loss
-* result in service interruption
-* result in membership loss
 
 ### Priority 2
 
@@ -1583,7 +1585,9 @@ Any task that, if not accomplished, will, at the least:
   * friend
   * close professional contact
 * negatively impact mental health
-* result in membership warning
+* result in 
+  * membership warning
+  * performance compromise
 
 ### Priority 3
 
