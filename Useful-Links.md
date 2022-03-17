@@ -1570,6 +1570,8 @@ Any task that, if not accomplished, will, at the least:
   * close professional contact
 * negatively impact physical health
 * result in data loss
+* result in service interruption
+* result in membership loss
 
 ### Priority 2
 
@@ -1581,6 +1583,7 @@ Any task that, if not accomplished, will, at the least:
   * friend
   * close professional contact
 * negatively impact mental health
+* result in membership warning
 
 ### Priority 3
 
