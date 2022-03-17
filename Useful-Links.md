@@ -809,6 +809,10 @@ Recreate initramfs: `update-initramfs -u -k all`
 
 [How to fix excessive reverse DNS lookups](https://www.reddit.com/r/pihole/comments/gytfbm/guide_how_to_discover_which_app_is_making_dns/)
 
+# Levi's
+
+[How to find a product style code](https://help.levi.com/hc/en-us/articles/360043530512-Levi-s-Products-What-is-a-PC9-)
+
 # Linux
 
 * [Basic Linux Commands](https://linuxize.com/post/basic-linux-commands/)
@@ -1552,6 +1556,43 @@ This is the speedtest your ISP is most likely to believe. They're not entirely w
 * [How to format your CSV file so you can import it into Todoist](https://todoist.com/help/articles/how-to-format-your-csv-file-so-you-can-import-it-into-todoist)
 * [Importing or exporting project templates](https://todoist.com/help/articles/importing-or-exporting-project-templates)
 
+## Priority Levels
+
+Any task that, if not accomplished, will, at the least:
+
+### Priority 1
+
+* cost more money than if accomplished
+* result in missed deadline at work
+* severely damage relationship with any of
+  * family member
+  * friend
+  * close professional contact
+* negatively impact physical health
+* result in data loss
+
+### Priority 2
+
+* damage professional 
+  * reputation
+  * brand
+* moderately damage relationship with any of 
+  * family member
+  * friend
+  * close professional contact
+* negatively impact mental health
+
+### Priority 3
+
+* slightly damage relationship with any of 
+  * family member
+  * friend
+  * close professional contact
+
+### Priority 4
+
+All other things that do not fit into the above 3 categories
+  
 # TPM
 
 [TPM 1.2, 2.0 and fTPM (firmware-based TPM) Information](http://aps2.toshiba-tro.de/kb0/TSB8B03XO0000R01.htm)
