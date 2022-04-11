@@ -631,6 +631,10 @@ This is the easiest method, but it is conservative and therefore may unrealistic
 
 [Home Lab Beginners guide – Hardware](https://haydenjames.io/home-lab-beginners-guide-hardware/)
 
+# IEEE
+
+[Region 4 Google Map](https://ewh.ieee.org/reg/4/map.php)
+
 # Illumos
 
 ## OpenIndiana
