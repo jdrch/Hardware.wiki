@@ -1549,7 +1549,7 @@ This is the speedtest your ISP is most likely to believe. They're not entirely w
 
 ## Ubuntu
 
-### [If the Telegram launch window has an error message only that says `FATAL: Could not open ~/.local/share/TelegramDesktop/log_startXX.txt' for writing log!`](https://github.com/telegramdesktop/tdesktop/issues/7481#issuecomment-605695563)
+### [If the Telegram launch window has an error message only that says `FATAL: Could not open '~/.local/share/TelegramDesktop/log_startXX.txt' for writing log!`](https://github.com/telegramdesktop/tdesktop/issues/7481#issuecomment-605695563)
 
 * Close the desktop app window
 * Delete `~/.local/share/TelegramDesktop/`
