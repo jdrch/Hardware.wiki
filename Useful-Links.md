@@ -1365,6 +1365,10 @@ Run:
 * [How to fix Resilio Sync launching under *both* `rslsync` and another user](https://forum.resilio.com/topic/72711-solved-ubuntu-debian-repo-installation-sync-loads-new-user-profile-after-system-reboots-from-kernel-update/?do=findComment&comment=156412)
 * [How to run multiple instances under different users](https://forum.resilio.com/topic/72681-linux-server-multiple-users-with-multiple-instances/?do=findComment&comment=155947)
 
+# Resonance
+
+[What is a Vibration Resonance?](https://www.desolutions.com/blog/2015/06/what-is-a-vibration-resonance/) (How to read a resonance plot)
+
 # `restic`
 
 * [How repo unlocks and prunes work together](https://forum.restic.net/t/very-old-lock-and-concerns-about-restic-unlock/2829/5)
