@@ -1268,6 +1268,10 @@ Run:
 
 `pip3 install -U pip`
 
+# POSIX
+
+[Open System Software for Critical Applications](https://www.aerodefensetech.com/component/content/article/adt/features/articles/39304) (why POSIX is still relevant) 
+
 # Postfix
 
 * [How to fix Postfix emails sent to Gmail addresses not being received](https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-postfix-as-a-send-only-smtp-server-on-debian-10)
