@@ -159,6 +159,10 @@ $ balooctl disable
 * [Writing Scripts on Linux using Bash](https://devconnected.com/writing-scripts-on-linux-using-bash/)
 * [Zsh/Bash startup files loading order (.bashrc, .zshrc etc.)](https://shreevatsa.wordpress.com/2008/03/30/zshbash-startup-files-loading-order-bashrc-zshrc-etc/)
 
+# Beams
+
+[Fixed beam calculator](https://calcresource.com/statics-fixed-beam.html)
+
 # BIOS
 
 [SOLUTION: Switch Windows 10 from RAID/IDE to AHCI operation](http://triplescomputers.com/blog/uncategorized/solution-switch-windows-10-from-raidide-to-ahci-operation/). Note that you will also have to [switch to AHCI in the BIOS](https://www.dell.com/community/XPS-Desktops/XPS-8500-boot-32GB-SSD-to-1TB-SSD-procedure/m-p/7687181/highlight/true#M53590).
