@@ -1296,6 +1296,12 @@ Run:
 
 [Disaster planning for regular folks](https://lcamtuf.coredump.cx/prep/index-old.shtml)
 
+# Printed Circuit Boards (PCBs)
+
+## Standoffs
+
+[How Pushout, Pull-through, Torque-out, etc. are determined](http://www.npfasteners.com/selfclinch/nsog-tech.htm)
+
 # Privacy
 
 [Mozilla Privacy Buying Guide](https://foundation.mozilla.org/en/privacynotincluded/)
