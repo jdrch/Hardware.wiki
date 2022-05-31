@@ -1548,6 +1548,9 @@ This is the speedtest your ISP is most likely to believe. They're not entirely w
 
 [How to run multiple `sudo` commands on the same line](https://askubuntu.com/a/634626): `sudo some-command && sudo some-other-command` or `sudo sh -c "some-command && some-other-command"`
 
+# SyncBack
+
+[BETA versions](https://www.2brightsparks.com/downloads-beta.html)
 
 # Synology
 
@@ -1707,7 +1710,7 @@ All other things that do not fit into the above 3 categories
 
 [vi Editor in UNIX](https://www.geeksforgeeks.org/vi-editor-unix/)
 
-# How to exit
+## How to exit
 
 1. Type `:wq`
 2. Hit `Enter`
