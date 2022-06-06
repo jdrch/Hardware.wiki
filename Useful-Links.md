@@ -1296,6 +1296,10 @@ Run:
 
 [Disaster planning for regular folks](https://lcamtuf.coredump.cx/prep/index-old.shtml)
 
+# Press fit
+
+[Best Practices for Press-Fit Assembly](https://www.assemblymag.com/articles/93984-best-practices-for-press-fit-assembly)
+
 # Printed Circuit Boards (PCBs)
 
 ## Standoffs
