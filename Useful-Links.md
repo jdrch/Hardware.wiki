@@ -377,6 +377,10 @@ Should be performed monthly. Put the following in the [root crontab](https://git
 
 [Ultimate physical limits to computation](https://arxiv.org/abs/quant-ph/9908043)
 
+# Cost of Living
+
+[Cost of Living Calculator](https://www.nerdwallet.com/cost-of-living-calculator)
+
 # COVID-19
 
 * [Association of Simulated COVID-19 Vaccination and Nonpharmaceutical Interventions With Infections, Hospitalizations, and Mortality](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2780539)
