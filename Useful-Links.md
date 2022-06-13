@@ -1087,7 +1087,7 @@ See [Option 2](https://www.tenforums.com/tutorials/83868-upgrade-storage-pool-st
 
 # MoCA
 
-[Setup guide]([https://www.reddit.com/r/HomeNetworking/comments/vbi9n8/comment/ic8ld94/?utm_source=reddit&utm_medium=web2x&context=3)
+[Setup guide]([https://www.reddit.com/r/HomeNetworking/comments/vbi9n8/comment/ic8ld94/)
 
 # `nano`
 
