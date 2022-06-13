@@ -1181,6 +1181,7 @@ Needs the following line:
 
 # Open Source
 
+* [Don't be that open-source user, don't be me](https://jacobtomlinson.dev/posts/2022/dont-be-that-open-source-user-dont-be-me/) - This article also does a good job of explaining why many people choose to pay for closed source software
 * [List of Open Source Initiative approved licenses](https://opensource.org/licenses/alphabetical)
 * [Open source licenses: What, which, and why](https://arstechnica.com/gadgets/2020/02/how-to-choose-an-open-source-license)
 * [Open source support difficulty](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1004111#31)
