@@ -1085,6 +1085,10 @@ See [Option 2](https://www.tenforums.com/tutorials/83868-upgrade-storage-pool-st
   * When the error message pops up again, click `Retry`
   * The installation should then proceed as normal
 
+# MoCA
+
+[Setup guide]([https://www.reddit.com/r/HomeNetworking/comments/vbi9n8/comment/ic8ld94/?utm_source=reddit&utm_medium=web2x&context=3)
+
 # `nano`
 
 [Getting started](https://www.redhat.com/sysadmin/getting-started-nano)
