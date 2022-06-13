@@ -1867,6 +1867,11 @@ For the Ethernet, MoCA, and Powerline solutions: depending on your situation you
 
 [How to install Windows 11 on almost any unsupported PC](https://www.xda-developers.com/install-windows-11-unsupported-pc/)
 
+## Supported CPUS
+
+* [AMD](https://docs.microsoft.com/en-us/windows-hardware/design/minimum/supported/windows-11-supported-amd-processors)
+* [Intel](https://docs.microsoft.com/en-us/windows-hardware/design/minimum/supported/windows-11-supported-intel-processors)
+
 # Wireless Charging
 
 [Wirless charging uses 47% more power than wired charging](https://onezero.medium.com/wireless-charging-is-a-disaster-waiting-to-happen-48afdde70ed9)
