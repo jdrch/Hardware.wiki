@@ -651,6 +651,18 @@ This is the easiest method, but it is conservative and therefore may unrealistic
 
 [Which OpenIndiana directories to backup for bare metal recovery](https://dev.to/jdrch/which-openindiana-directories-to-backup-for-bare-metal-recovery-3a3j)
 
+### Disk Upgrade
+
+Use the ZFS mirroring capability:
+
+`# zpool attach -f ... ... ...`
+
+You could also use:
+
+`# zpool replace [-f] pool device [new_device]`
+
+Wait for the resilver to complete. The result will be a two-way mirror, in the case of the first command. Then, detach the small disk and try booting from the big one, again for the first command. 
+
 ### General documentation
 
 * [Oracle Solaris Information Library](https://docs.oracle.com/cd/E37838_01/)
