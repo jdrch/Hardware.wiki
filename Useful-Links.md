@@ -100,6 +100,12 @@ Where `X.Y` is the LineageOS version you’re using, e.g. 16.0. You should see a
 
 [How to Use APIs (explained from scratch)](https://www.secjuice.com/how-to-use-apis/)
 
+# Apple
+
+## Macs
+
+[Some Macs are getting fewer updates than they used to. Here’s why it’s a problem](https://arstechnica.com/gadgets/2022/07/some-macs-are-getting-fewer-updates-than-they-used-to-heres-why-its-a-problem/)
+
 # `apt`
 
 * [Fixing “The following packages have been kept back” Error While Updating Ubuntu and Debian-based Linux Distributions](https://itsfoss.com/following-packages-have-been-kept-back/)
