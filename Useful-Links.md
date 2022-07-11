@@ -1299,6 +1299,10 @@ Run:
 
 `pip3 install -U pip`
 
+# Podcasts
+
+[Get podcasts RSS feed URLs](https://getrssfeed.com/)
+
 # POSIX
 
 [Open System Software for Critical Applications](https://www.aerodefensetech.com/component/content/article/adt/features/articles/39304) (why POSIX is still relevant) 
