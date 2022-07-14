@@ -571,6 +571,14 @@ If there is no junction box in step 1, then detach the wall plates from the wall
 
 [Manual](https://gparted.org/display-doc.php?name=help-manual)
 
+# GPG
+
+## Gpg4Win
+
+### Kleopatra
+
+[How to set the passphrase timer](https://dev.gnupg.org/T4449#160339)
+
 # HDDs
 
 ## 4Kn vs. 512e
