@@ -421,6 +421,13 @@ All products listed under this heading are [Wi-Fi certified](https://www.wi-fi.o
 
 [Plugable USB 3.1 Gen 2 Tool-free NVMe Enclosure](https://plugable.com/products/usbc-nvme)
 
+# Paper
+
+## Printer
+
+* [HP Premium32™](https://hppaper.com/na/product/hp-premium-32/)
+* [Hammermill Premium Color Copy, 32lb, 8.5x11, 500 Sheets Per Ream](https://www.hammermill.com/products/premium-color-copy-paper)
+
 # Scanners
 
 ## Automatic Document Feed (ADF)/Flatbed
