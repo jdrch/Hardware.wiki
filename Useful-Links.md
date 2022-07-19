@@ -959,6 +959,11 @@ Sources:
 
 [How to move Microsoft OneNote 2016 (& later?) notes from one PC to another](https://dev.to/jdrch/how-to-move-microsoft-onenote-2016-later-notes-from-one-pc-to-another-162b)
 
+# Microsoft Outlook
+
+* [How to get around Outlook 365 automatically encrypting emails you save to your computer](https://dev.to/jdrch/how-to-get-around-outlook-365-automatically-encrypting-emails-you-save-to-your-computer-4530)
+* [How to restore the People Pane in Outlook 365](https://dev.to/jdrch/how-to-restore-the-people-pane-in-outlook-365-35be)
+
 # Microsoft Windows 
 
 * [How to perform a clean boot in Windows](https://support.microsoft.com/en-us/help/929135/how-to-perform-a-clean-bot-in-windows)
