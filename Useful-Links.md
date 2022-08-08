@@ -169,6 +169,16 @@ $ balooctl disable
 
 [Fixed beam calculator](https://calcresource.com/statics-fixed-beam.html)
 
+# Benchmarks
+
+## CPUs
+
+[Passmark Software - CPU Benchmark Charts](https://www.cpubenchmark.net/)
+
+## GPUs
+
+[Passmark Software - Video Card (GPU) Benchmark Charts](https://www.videocardbenchmark.net/)
+
 # BIOS
 
 [SOLUTION: Switch Windows 10 from RAID/IDE to AHCI operation](http://triplescomputers.com/blog/uncategorized/solution-switch-windows-10-from-raidide-to-ahci-operation/). Note that you will also have to [switch to AHCI in the BIOS](https://www.dell.com/community/XPS-Desktops/XPS-8500-boot-32GB-SSD-to-1TB-SSD-procedure/m-p/7687181/highlight/true#M53590).
