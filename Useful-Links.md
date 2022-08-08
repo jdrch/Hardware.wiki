@@ -1634,6 +1634,12 @@ This is the speedtest your ISP is most likely to believe. They're not entirely w
 
 * [ Google Play to F-Droid Migration & Setup of Termux, Termux:Tasker, & Termux:Styling](https://dev.to/jdrch/google-play-to-f-droid-migration-setup-of-termux-termux-tasker-termux-styling-503g)
 
+# Time Zones
+
+## Conversion
+
+[World Time Buddy](https://www.worldtimebuddy.com/)
+
 # Todoist 
 
 * [Set a recurring due date](https://todoist.com/help/articles/set-a-recurring-due-date)
