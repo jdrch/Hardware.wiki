@@ -392,10 +392,15 @@ Don't use anything other than Mechanical unless you absolutely have to. Everythi
 * [QuickEdit Text Editor Pro](https://play.google.com/store/apps/details?id=com.rhmsoft.edit.pro&hl=en_US) (Android)
 * [Sublime Text](https://www.sublimetext.com/) (FreeBSD, Linux, Windows)
 
+# Time Zones
+
+## Converters
+
+[World Time Buddy](https://www.worldtimebuddy.com/mobile-app) (Android, iOS)
+
 # Twitter Clients
 
 * [Tweeten](https://tweetenapp.com) (Chrome, macOS, Windows)
-* [Tweetings](http://www.tweetings.net/) (Android, iOS, iPadOS)
 * Twitter (Android, iOS, web, [Windows](https://www.microsoft.com/en-us/p/twitter/9wzdncrfj140))
 
 # Two Factor Authentication App
@@ -419,6 +424,12 @@ Don't use anything other than Mechanical unless you absolutely have to. Everythi
 # Volume Spanners
 
 [StableBit DrivePool](https://stablebit.com/DrivePool)
+
+# Weather
+
+[Weather Underground](https://www.wunderground.com/download) (Android, iOS) 
+
+It's difficult to find recent independent weather app accuracy studies, but in my experience (Upper Midwest, US) Weather Underground is pretty spot on. The annual subscription is worth it to escape ads and get extended forecasts.
 
 # Web Browsers 
 
