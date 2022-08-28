@@ -352,6 +352,10 @@ Should be performed monthly. Put the following in the [root crontab](https://git
 
 [Average New-Vehicle Prices Continue to Surpass $40,000, Up More Than 5% in January 2021, According to Kelley Blue Book](https://mediaroom.kbb.com/2021-02-15-Average-New-Vehicle-Prices-Continue-to-Surpass-40-000-Up-More-Than-5-in-January-2021-According-to-Kelley-Blue-Book)
 
+# Carbon Monoxide Detectors
+
+[Where should I place a carbon monoxide detector?](https://www.epa.gov/indoor-air-quality-iaq/where-should-i-place-carbon-monoxide-detector)
+
 # Certificates
 
 [Everything you should know about certificates and PKI but are too afraid to ask](https://smallstep.com/blog/everything-pki/)
@@ -1526,6 +1530,10 @@ Often, the best fix for a malfunctioning task is to completely delete it, then r
 # smartmontools
 
 https://www.smartmontools.org/wiki/TocDoc
+
+# Smoke Alarms
+
+[Installing and maintaining smoke alarms](https://www.nfpa.org/Public-Education/Staying-safe/Safety-equipment/Smoke-alarms/Installing-and-maintaining-smoke-alarms)
 
 # Snapper
 
