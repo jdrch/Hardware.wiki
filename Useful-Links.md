@@ -417,7 +417,7 @@ e.g. `cp /sdcard/Sync/Scripts/Shell/MoveFilesToSync.sh ~/.termux/tasker/MoveFile
 
 # crontab
 
-## How to edit the root crontab in Debian
+## How to edit the root crontab in Debian & openSUSE
 
 Pretty much anything that requires `sudo` needs to be put here:
 
