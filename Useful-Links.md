@@ -1171,9 +1171,13 @@ Restart the NFS server to load your changes: `# systemctl restart nfs-kernel-ser
 
 ### Client
 
-#### Terminal
+#### Terminal (Debian & Debian-based distros)
 
 `# mount -t nfs -o nfsv4 ServerIPAddress:/PathToServerShare /LocalMountPath`
+
+#### Terminal (openSUSE)
+
+`# mount -t nfs -o nfsvers=4 ServerIPAddress:/PathToServerShare /LocalMountPath`
 
 #### `/etc/fstab`
 
