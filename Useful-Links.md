@@ -612,6 +612,10 @@ Per an anonymous Seagate engineering source, 512e HDDs outsell 4Kn HDDs by a wid
 * Windows: `Trim` should be listed under `Features` for the HDD in CrystalDiskInfo
 * Linux: `TRIM` should be listed under `Commands/features:` in the output of `# hdparm -I /dev/DiskName`
 
+## Noise
+
+[HDD noise dependent on mounting](https://www.reddit.com/r/DataHoarder/comments/yif2w2/comment/iuwjh9f/)
+
 ## Power consumption
 
 How to calculate HDD max power consumption (you will need the HDD user manual to find the needed input data): 
