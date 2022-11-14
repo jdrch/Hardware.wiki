@@ -331,8 +331,7 @@ This is the 1 Gb/s standard.
 
 The following routers offer enterprise level performance, line speed routing in specs, and easy OpenVPN functionality while still covering consumer features such as UPnP.
 
-* [Netgate SG-3100 & Above](https://store.netgate.com/Assets/Images/ChartsTables/Netgate_Hardware_Comparison_Chart.png)
-* [NETGEAR BR200 Insight Instant VPN Router](https://www.netgear.com/images/datasheet/security/BR200.pdf)
+* [Netgate 4100 & above](https://www.netgate.com/appliances)
 
 The following devices do not offer GUI OpenVPN or Wireguard support, but still support UPnP:
 
