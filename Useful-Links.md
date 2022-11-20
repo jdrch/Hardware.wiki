@@ -108,6 +108,7 @@ Where `X.Y` is the LineageOS version you’re using, e.g. 16.0. You should see a
 * [Fixing “The following packages have been kept back” Error While Updating Ubuntu and Debian-based Linux Distributions](https://itsfoss.com/following-packages-have-been-kept-back/)
 * [How to clean up sources](https://askubuntu.com/a/762815/932418)
 * How to find a package's installed dependencies: `# apt-cache rdepends --installed PackageName`. For soft dependencies (which may or may not be already installed) use `# apt show PackageName`
+* How to fix `Key is stored in legacy trusted.gpg keyring` warning: `# cp /etc/apt/trusted.gpg /etc/apt/trusted.gpg.d`
 
 # Aquantia
 
@@ -1638,6 +1639,18 @@ This is the speedtest your ISP is most likely to believe. They're not entirely w
 * [Understanding something about udev's normal network device names on Linux](https://utcc.utoronto.ca/~cks/space/blog/linux/UdevNetworkDeviceNaming)
 * [Using systemd journals to troubleshoot transient problems](https://opensource.com/article/20/8/journals-systemd)
 * [vs. init](https://retrocomputing.stackexchange.com/a/14163/16563)
+
+# Teamviewer
+
+## Linux
+
+### How to fix `W: An error occurred during the signature verification. The repository is not updated and the previous index files will be used. GPG error: http://linux.teamviewer.com/deb stable InRelease: The following signatures couldn't be verified because the public key is not available` error
+
+```
+curl -L https://download.teamviewer.com/download/linux/signature/TeamViewer2017.asc | gpg --dearmor | sudo apt-key add -
+# cp /etc/apt/trusted.gpg /etc/apt/trusted.gpg.d
+# apt update
+```
 
 # Telegram
 
