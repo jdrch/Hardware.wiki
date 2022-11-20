@@ -1150,6 +1150,10 @@ See [Option 2](https://www.tenforums.com/tutorials/83868-upgrade-storage-pool-st
 * [Installation instructions](https://napp-it.org/manuals/nas_en.html) (see **Install napp-it/ setup your NAS ready to use**)
 * `napp-it-18.12.zip`, `nappit2.sh`, & `setup-napp-it.log` can all be safely deleted after successful installation
 
+# Nautilus
+
+* How to fix Nautilus not starting: `$ tracker3 reset --filesystem`
+
 # Networking
 
 * [An Introduction to Computer Networks](http://intronetworks.cs.luc.edu/current2/html/)
