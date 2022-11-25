@@ -1838,6 +1838,10 @@ All other things that do not fit into the above 3 categories
 * [Powershell commands & ReFS setup](https://superuser.com/a/1261589/264738)
 * [Shadow Explorer (shadow copies browsing tool)](https://www.shadowexplorer.com/downloads.html)
 
+# VPNs
+
+[Battle of the VPNs: Which one is fastest? (speed test)](https://medium.com/netmaker/battle-of-the-vpns-which-one-is-fastest-speed-test-21ddc9cd50db)
+
 # Wi-Fi
 
 * [Advanced Intel® Wireless Adapter Settings](https://www.intel.com/content/www/us/en/support/articles/000005585/network-and-i-o/wireless-networking.html)
