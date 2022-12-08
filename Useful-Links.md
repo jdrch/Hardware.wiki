@@ -1979,7 +1979,8 @@ For the Ethernet, MoCA, and Powerline solutions: depending on your situation you
 
 # Xbox
 
-[How to fix X/S Enhanced game discs failing to install on the Xbox Series X or Xbox Series S](https://answers.ea.com/t5/Technical-Issues/XSX-BF2042-won-t-install-update-or-launch/m-p/11102900#M17560)
+* [How to fix X/S Enhanced game discs failing to install on the Xbox Series X or Xbox Series S](https://answers.ea.com/t5/Technical-Issues/XSX-BF2042-won-t-install-update-or-launch/m-p/11102900#M17560)
+* [How to fix nothing loading](https://www.reddit.com/r/xboxone/comments/7amyh3/comment/izg2qxw/?utm_source=reddit&utm_medium=web2x&context=3)
 
 # [The XY Problem](http://xyproblem.info/)
 
