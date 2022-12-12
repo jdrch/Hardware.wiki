@@ -62,10 +62,11 @@ These recommendations are primarily storage oriented.
 
 #### Full
 
-* Fractal 
-  * [Define 7 XL](https://www.fractal-design.com/products/cases/define/define-7-xl/black/)
+Custom prebuilt PCs using Fractal cases can be bought from [AVADirect](https://www.avadirect.com).
+
+* Fractal
   * [Meshify 2 XL](https://www.fractal-design.com/products/cases/meshify/?size=full-size) (same size as the Define 7 XL, minus the external 5.25 in bays)
-    * [HDD Tray kit – Type-B (2-pack)](https://www.fractal-design.com/products/accessories/hdd-kit-type-b-2-pack/black/)
+    * [HDD Tray kit – Type-B (2-pack)](https://www.fractal-design.com/products/accessories/mounting/hdd-kit-type-b-2-pack/)
 
 ## Rackmount (# of 3.5" HDDs || Max # & type of AICs)
 
