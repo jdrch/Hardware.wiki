@@ -329,8 +329,9 @@ TL,DR: it's too much trouble.
 * [BTRFS and free space - emergency response](https://ohthehugemanatee.org/blog/2019/02/11/btrfs-out-of-space-emergency-response/)
 * [Cheatsheet](https://blog.programster.org/btrfs-cheatsheet)
 * [Filesystem error handling](https://danluu.com/filesystem-errors/)
-* [Maximum number of snapshots per subvolume](https://btrfs.wiki.kernel.org/index.php/Gotchas#Having_many_subvolumes_can_be_very_slow) (12)
+* ~~[Maximum number of snapshots per subvolume](https://btrfs.wiki.kernel.org/index.php/Gotchas#Having_many_subvolumes_can_be_very_slow) (12)~~ This limitation seems to have been fixed in Linux kernel version 5 and later
 * [Scrubbing and Balancing Maintenance Guidelines](https://www.spinics.net/lists/linux-btrfs/msg90536.html)
+* [raid5/6 Write hole problem is intrinsic to Btrfs, may never be fixed](https://btrfs.readthedocs.io/en/latest/btrfs-man5.html#missing-incomplete-support)
 
 ## Creation
 
