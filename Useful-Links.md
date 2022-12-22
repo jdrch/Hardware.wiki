@@ -312,18 +312,6 @@ The 2 monitors should now have an extended desktop. Use `Meta` -> `Display Setti
 5. Run `# chmod +x /bin/rslsync`
 6. Run `./rslsync --storage /absolute/path/to/home/.sync/folder` to start `rslsync`
 
-## Why I might no longer run BSD
-
-TL,DR: it's too much trouble.
-
-* I need a DE. This eliminates NetBSD and Dragonfly BSD
-* I need native ZFS support. This eliminates OpenBSD
-* I need proper rc.d support. This eliminates GhostBSD, which uses OpenRC
-  * I used GhostBSD for around 2 months, but eventually dropped it due to limited features (MATE is about as useless a DE as you can imagine) and stuff just not working reliably. The latter included, but it not limited to
-    * I couldn't get 3rd party services to start reliably at boot. I wound up having to use an `@reboot` crontab entry as a workaround, but of course that doesn't help if the service crashes
-    * I couldn't get NFS shares to mount reliably at boot, even with an `@reboot` crontab entry, or to mount at all otherwise at times
-* Instant Workstation for FreeBSD is unreliable (on legacy hardware)
-
 # Btrfs
 
 * [BTRFS and free space - emergency response](https://ohthehugemanatee.org/blog/2019/02/11/btrfs-out-of-space-emergency-response/)
@@ -1331,6 +1319,7 @@ See [here](https://www.reddit.com/r/Android/comments/fr4j9t/on_compact_android_p
 # Pi-hole
 
 * [How do I update Pi-hole?](https://discourse.pi-hole.net/t/how-do-i-update-pi-hole/249/13): `# pihole -up`
+* [How to get 3rd party apps to work with Pi-hole's API changes](https://pi-hole.net/blog/2022/11/17/upcoming-changes-authentication-for-more-api-endpoints-required/#page-content) - Change the URL or API path, but keep the API key in its corresponding field
 * [If FTL isn't running in the web console but has high CPU usage](https://discourse.pi-hole.net/t/pihole-ftl-using-all-my-cpu-and-breaks-all-internet-connectivity/15672/6?u=jdrch):
   * `# service pihole-FTL stop`
   * `# mv /etc/pihole/pihole-FTL.db /etc/pihole/pihole-FTL.db.old`
