@@ -1541,6 +1541,12 @@ Often, the best fix for a malfunctioning task is to completely delete it, then r
 
 [Crying Rape](https://slate.com/human-interest/2014/09/false-rape-accusations-why-must-we-pretend-they-never-happen.html)
 
+# Science fiction
+
+## Hard
+
+[Atomic Rockets](http://projectrho.com/public_html/rocket/)
+
 # Signal transmission speeds
 
 [Velocity Factors](https://en.wikipedia.org/wiki/Velocity_factor#Typical_velocity_factors) for various media
