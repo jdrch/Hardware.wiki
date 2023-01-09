@@ -1,5 +1,13 @@
 Note: I haven't used everything on this list. Some of these products are simply what I consider to be the best or best value for money in their category.
 
+# AC Adapters
+
+## HP ZBook 15 Power G9
+
+* HP 4SC18AA#ABA - There is no official HP listing for this adapter, so just search for the model number
+* [Insignia™ - Universal 180W High Power Laptop Charger - Black](https://www.bestbuy.com/site/insignia-universal-180w-high-power-laptop-charger-black/6406930.p?skuId=6406930) (use tip 20)
+
+
 # Adjustable Shelving
 
 * [Borroughs Rivet-Span® Boltless Shelving Solutions](https://www.borroughs.com/products/rivet-span-boltless-shelving-solutions/)
