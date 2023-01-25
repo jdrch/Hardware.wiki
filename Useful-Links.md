@@ -1552,6 +1552,10 @@ Often, the best fix for a malfunctioning task is to completely delete it, then r
 
 [Velocity Factors](https://en.wikipedia.org/wiki/Velocity_factor#Typical_velocity_factors) for various media
 
+# Slavery
+
+[Slave Voyages](https://www.slavevoyages.org)
+
 # smartmontools
 
 https://www.smartmontools.org/wiki/TocDoc
