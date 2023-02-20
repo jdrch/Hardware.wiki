@@ -520,6 +520,10 @@ If there is no junction box in step 1, then detach the wall plates from the wall
 
 [Move from Evernote to OneNote](https://discussion.evernote.com/forums/topic/123650-move-from-evernote-to-onenote/) - The official Microsoft guide for this omits a lot of important details. This will fill you in. 
 
+# EVs
+
+[Digging deeper into how temperature and speed impact EV range](https://www.geotab.com/blog/ev-range-impact-of-speed-and-temperature/)
+
 # `exim4`
 
 [Instant fix for Exim4 ‘mailing to remote domains not supported’ error](https://bobcares.com/blog/exim4-mailing-to-remote-domains-not-supported/)
