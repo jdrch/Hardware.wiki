@@ -1634,6 +1634,10 @@ This is the speedtest your ISP is most likely to believe. They're not entirely w
 * [The SSD Endurance Experiment: They’re all dead](https://techreport.com/review/27909/the-ssd-endurance-experiment-theyre-all-dead/)
 * [Some Observations on SSD Bit Rot](https://www.dropbox.com/sh/30hr2cd0rsu17a8/AACsr0shX7IiHjk9Ze4m8QkMa?dl=0)
 
+# STEM
+
+[Messages Matter Full Research Findings](https://discovere.org/wp-content/uploads/2023/02/Messages-Matter-Full-Research-Report-Feb-2023.pdf)
+
 # Stress Analysis
 
 [Lug Analysis](https://mechanicalc.com/reference/lug-analysis#air-force-method)
