@@ -345,9 +345,13 @@ Should be performed monthly. Put the following in the [root crontab](https://git
 
 [Effect of poor cabling on a service loop](https://www.reddit.com/r/HomeNetworking/comments/ig0kxr/would_like_casual_advice_regarding_comcast_cable/g2u759c/)
 
-# Car Sales 
+# Cars 
 
-## Numbers
+* [What's The Difference Between AWD and 4WD? | Why The Systems Are More Important Than The Terms](https://www.youtube.com/watch?v=cD4dNv-jBOY)
+
+## Sales 
+
+### Numbers
 
 * [CarSalesBase](https://carsalesbase.com/)
 * [GoodCarBadCar](https://www.goodcarbadcar.net/)
