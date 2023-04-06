@@ -830,6 +830,10 @@ How to create and start a service: see [Steps 10 - 14](https://www.reddit.com/r/
 
 Recreate initramfs: `update-initramfs -u -k all`
 
+# Interstellar Trade
+
+[Theory of Interstellar Trade](https://www.princeton.edu/~pkrugman/interstellar.pdf)
+
 # IoT
 
 [Why Smart TVs, x86-64, Raspberry Pis, and consoles are the only IoT devices allowed in my house](https://www.reddit.com/r/HomeNetworking/comments/lz35fs/isolating_smart_devices_and_general_privacy/gq1uavv/?utm_source=reddit&utm_medium=web2x&context=3)
