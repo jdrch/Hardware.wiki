@@ -138,8 +138,9 @@ You should find the driver download there. From what I've seen in various forum 
 
 [How to ensure your board can boot generic kernels](https://marcin.juszkiewicz.com.pl/2021/01/20/standards-are-boring/)
 
-# Artifical Gravity
+# Artificial Gravity
 
+* [Artificial Gravity Countermeasure Evidence Report](https://humanresearchroadmap.nasa.gov/evidence/other/AG%20Evidence%20Report.pdf)
 * [SpinCalc](https://www.artificial-gravity.com/sw/SpinCalc/)
 * [Space Calc](https://space.geometrian.com/calcs/artificial-gravity.php)
 * [Targeting myostatin/activin A protects against skeletal muscle and bone loss during spaceflight](https://www.pnas.org/content/early/2020/09/01/2014716117)
