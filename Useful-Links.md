@@ -1716,6 +1716,10 @@ curl -L https://download.teamviewer.com/download/linux/signature/TeamViewer2017.
 
 [World Time Buddy](https://www.worldtimebuddy.com/)
 
+# Tires
+
+[Tire Test Results : In Search of the Fastest Tire and Wheel Width Combination](https://www.reddit.com/r/cars/comments/12veqwu/comment/jhjf7vu/?utm_source=reddit&utm_medium=web2x&context=3)
+
 # Todoist 
 
 * [Set a recurring due date](https://todoist.com/help/articles/set-a-recurring-due-date)
