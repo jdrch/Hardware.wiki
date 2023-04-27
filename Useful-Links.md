@@ -1591,6 +1591,16 @@ https://www.smartmontools.org/wiki/TocDoc
 
 [Runs FreeBSD 12](https://www.reddit.com/r/PS5/comments/juggo1/has_anyone_done_an_nmap_scan_of_the_ps5_to/)
 
+# Space Travel
+
+## Landing
+
+[How to Land on a Planet Safely](https://publishing.aip.org/publications/latest-content/how-to-land-on-a-planet-safely/)
+
+## Spaceflight
+
+[Realizing “2001: A Space Odyssey”: Piloted Spherical Torus Nuclear Fusion Propulsion](https://ntrs.nasa.gov/api/citations/20050160960/downloads/20050160960.pdf) (*Discovery II* design)
+
 # Speed tests
 
 ## [DSLReports.com](http://www.dslreports.com/speedtest)
