@@ -2076,7 +2076,9 @@ For the Ethernet, MoCA, and Powerline solutions: depending on your situation you
 # `zypper`
 
 * If you get a `not found on this medium` error during `# zypper dup`, run `# zypper ref` and then run `# zypper dup` again
+* List all repositories: `# zypper lr -E -e - |grep name=`
 * [`man` page](https://en.opensuse.org/SDB:Zypper_manual)
+* Remove a repository: `zypper rr repo_name`
 * [Wiki](https://en.opensuse.org/SDB:Zypper_usage)
 
 ## `apt` equivalents
