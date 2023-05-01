@@ -348,6 +348,8 @@ Should be performed monthly. Put the following in the [root crontab](https://git
 
 # Cars 
 
+* [Making the case for in-wheel motors](https://www.sae.org/news/2021/07/making-the-case-for-in-wheel-motors)
+* [Protean Electric’s In-Wheel Motors Could Make EVs More Efficient](https://spectrum.ieee.org/protean-electrics-inwheel-motors-could-make-evs-more-efficient)
 * [What's The Difference Between AWD and 4WD? | Why The Systems Are More Important Than The Terms](https://www.youtube.com/watch?v=cD4dNv-jBOY)
 
 ## Sales 
