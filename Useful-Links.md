@@ -466,7 +466,11 @@ Pretty much anything that requires `sudo` needs to be put here:
 
 # DHCP
 
-[DHCP Scope](https://ubuntu.com//blog/dhcp-scope) - This is an excellent, concise writeup of how DHCP works.
+[DHCP Scope](https://ubuntu.com//blog/dhcp-scope) - This is an excellent, concise writeup of how DHCP works
+
+# digiKam
+
+[Nightly Windows 64-but builds](https://binary-factory.kde.org/view/Windows%2064-bit/job/) - If you're having trouble installing the stable release on Windows, try this instead
 
 # Disk Erasure
 
