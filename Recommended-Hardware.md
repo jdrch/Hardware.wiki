@@ -292,6 +292,11 @@ Bosch [GLM 50 C](https://www.boschtools.com/us/en/boschtools-ocs/laser-measures-
 * [Monoprice](https://www.monoprice.com/category/cables/bulk-networking-cables/cat8-bulk-ethernet-cables) (highest Cat cable rating)
 * [Commscope](https://www.commscope.com/) (for serious in-wall structured cabling; generally used by professional contractors)
 
+## Mobile hotspots
+
+* [Nighthawk® M6 Pro 5G mmWave WiFi 6E Mobile Hotspot Router, Up to 8Gbps, Unlocked](https://www.netgear.com/home/mobile-wifi/hotspots/mr6550/)
+* [Inseego MiFi M2100 5G UW](https://inseego.com/download/datasheet-mifim2100-Verizon.pdf)
+
 ## Modems
 
 ### Cable
