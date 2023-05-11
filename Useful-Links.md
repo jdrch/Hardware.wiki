@@ -550,6 +550,13 @@ If there is no junction box in step 1, then detach the wall plates from the wall
 
 Use `sudo -i` instead
 
+## How to change user emails
+
+* Run `# nano /etc/aliases`
+* Add emails to the above such as `root: email@address.com`
+* Run `# dnf install exim`
+* `# newaliases`
+
 # `find`
 
 ## Syntax
