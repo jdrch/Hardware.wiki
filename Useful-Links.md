@@ -544,6 +544,12 @@ If there is no junction box in step 1, then detach the wall plates from the wall
 
 [Effects of Grill Patterns on Fan Performance/Noise](https://www.pugetsystems.com/labs/articles/Effects-of-Grill-Patterns-on-Fan-Performance-Noise-107/)
 
+# Fedora
+
+## How to `su`
+
+Use `sudo -i` instead
+
 # `find`
 
 ## Syntax
