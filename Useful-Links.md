@@ -1664,6 +1664,10 @@ A typical "good" signal strength for cable modems is somewhere between +/- 7 dB.
 
 Try using a VPN with an endpoint in a major city nearby or in a major city near the datacenter of the service you're trying to use. 
 
+## [Internet Speed Test](https://speed.cloudflare.com/)
+
+Probably the closest competitor to DSLreports' gold standard test. Unlike the latter, its Network Quality Score gives immediate, actionable results as opposed to jargon.
+
 ## Speedtest.net
 
 Good indicator of ping; some ISPs don't like it because they think it underestimates speed.
