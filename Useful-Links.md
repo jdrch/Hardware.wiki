@@ -1448,6 +1448,10 @@ Run:
 * [API](https://pushover.net/api)
 * [Example code and Pushover libraries](https://support.pushover.app/i44-example-code-and-pushover-libraries)
 
+# Psychology
+
+[Lonely people see the world differently, according to their brains](https://arstechnica.com/science/2023/07/lonely-people-see-the-world-differently-according-to-their-brains/)
+
 # [r/DataHoarder](https://www.reddit.com/r/DataHoarder/)
 
 [Wiki](https://old.reddit.com/r/DataHoarder/wiki/index)
