@@ -7,7 +7,6 @@
 
 # Antimalware
 
-* [Avira Antivirus Pro](https://www.avira.com/en/antivirus-pro) (macOS, Windows)
 * [chkrootkit](http://www.chkrootkit.org/) (FreeBSD, Linux, OpenIndiana)
 * [ClamAV](https://www.clamav.net/) (FreeBSD, Linux)
 * [Windows Defender Antivirus](https://www.microsoft.com/en-us/windows/comprehensive-security) (Windows)
@@ -27,15 +26,11 @@
 **NOTE:** These do not necessarily have equivalent features. 
 
 * [Back In Time](https://github.com/bit-team/backintime) (Linux)
-* [BorgBackup](https://www.borgbackup.org/) (Linux, macOS, OpenIndiana)  + [Vorta](https://github.com/borgbase/vorta) (Linux, macOS)
 * [Duplicati](https://www.duplicati.com/) (Windows & more)
 * [Restic](https://restic.net/) (FreeBSD, Linux, OpenIndiana, Windows)
 * [rpi-clone](https://github.com/billw2/rpi-clone) (Linux)
-* [Snapper](http://snapper.io/) (Linux)
 * [Syncback Freeware](https://www.2brightsparks.com/freeware/freeware-hub.html) (Windows)
 * [System Restore](https://docs.microsoft.com/en-us/windows/win32/sr/system-restore-reference) (Windows)
-* [Time Slider](https://docs.oracle.com/cd/E37838_01/html/E61017/timeslider.html#scrolltoc) (OpenIndiana, Solaris)
-* [Timeshift](https://github.com/teejee2008/Timeshift) (Linux)
 * [TWRP](https://twrp.me) (Android)
 * Veeam Agent FREE ([Linux](https://www.veeam.com/linux-backup-free.html), [Windows](https://www.veeam.com/windows-endpoint-server-backup-free.html))
 * [Volume Shadow Copy](https://docs.microsoft.com/en-us/windows/win32/vss/volume-shadow-copy-service-overview) + [ShadowExplorer](https://www.shadowexplorer.com/downloads.html) (Windows)
@@ -58,6 +53,7 @@ There are many people who swear by `rsync`, but I find it obtuse to use, so it's
 
 * [All-In-One Calculator](https://play.google.com/store/apps/details?id=all.in.one.calculator&hl=en_US) (Android)
 * Calculator (Windows)
+* [Calculator with History Tape](https://apps.apple.com/us/app/calculator-with-history-tape/id1458457890 (iOS)
 
 # Calendars
 
@@ -67,12 +63,11 @@ There are many people who swear by `rsync`, but I find it obtuse to use, so it's
 
 * [Challenger Comics Viewer](https://play.google.com/store/apps/details?id=org.kill.geek.bdviewer) (Android)
 * [ComicRack](https://play.google.com/store/apps/details?id=com.cyo.comicrack.viewer) (Android, Windows)
-  * ComicRack hasn't been updated in aeons, but it's still pretty far ahead of the competition in features, spit, and polish
+* [Sumatra PDF](https://www.sumatrapdfreader.org/free-pdf-reader)
 
 # Community Chat Clients
 
 * [Discord](https://discordapp.com) (Android, iOS, Linux, macOS, web, Windows)
-* [Matrix](https://matrix.org/) - If open source, software "freedom" (note the quotes) and extreme privacy and security are your thing, this is the ticket for you
 * [Slack](https://slack.com/) (Android, iOS, macOS, web, Windows)
 * [Telegram](https://telegram.org/) (Android, FreeBSD, iOS, Linux, macOS, web, Windows)
 
@@ -144,6 +139,7 @@ There are many people who swear by `rsync`, but I find it obtuse to use, so it's
 
 # IPTV Players
 
+* [IPTV - Watch TV Online](https://apps.apple.com/tr/app/iptv-watch-tv-online/id1516946830)
 * [IPTV Smarters Pro](https://www.iptvsmarters.com/) (Android, iOS) **WARNING**: Although this app is available for other platforms, I can recommend it on mobile only
 * [MyIPTV Player](https://www.microsoft.com/en-us/p/myiptv-player/9pjj2nmbf0tr) (Xbox)
 * [ProgTV](https://www.progdvb.com/index/progtv/progtv-win) (Windows)
@@ -151,6 +147,11 @@ There are many people who swear by `rsync`, but I find it obtuse to use, so it's
 # Media Players
 
 [VLC](https://www.videolan.org) (Android, FreeBSD, Linux, macOS, Windows) (Android, FreeBSD, Linux, macOS, Xbox, Windows)
+
+# Monitoring
+
+* [Checkmk](https://checkmk.com/)
+* [Cockpit](https://cockpit-project.org/)
 
 # Music Players
 
@@ -187,17 +188,13 @@ There are many people who swear by `rsync`, but I find it obtuse to use, so it's
 
 #### FreeBSD
 
-##### Desktop
-
-[FuryBSD KDE](https://www.furybsd.org/)
-
 ##### Firewall
 
 [pfSense](https://www.pfsense.org/)
 
 ##### NAS
 
-[FreeNAS](https://www.freenas.org/) (Soon to become [TrueNAS Core](https://www.ixsystems.com/blog/freenas-truenas-unification/))
+[TrueNAS CORE](https://www.truenas.com/truenas-core/)
 
 ##### Server
 
@@ -207,7 +204,7 @@ There are many people who swear by `rsync`, but I find it obtuse to use, so it's
 
 #### Internet of Things (IoT)
 
-[Raspbian](https://www.raspberrypi.org/downloads/raspbian/)
+[Raspberry Pi OS](https://www.raspberrypi.com/software/)
 
 #### Desktop
 
@@ -223,7 +220,6 @@ Debian Stable + [Cockpit](https://cockpit-project.org/)
 
 ### Android
 
-* [LineageOS](https://lineageos.org/)
 * [Samsung One UI](https://www.samsung.com/us/apps/one-ui/)
 
 ### [Microsoft Windows Semi-Annual Channel](https://docs.microsoft.com/en-us/windows/deployment/update/waas-overview#semi-annual-channel)
@@ -243,7 +239,7 @@ Server (Since 2019, Microsoft has dropped the "Server" part of the name, calling
 
 #### Desktop & Server
 
-[Oracle Solaris](https://www.oracle.com/solaris/solaris11/downloads/solaris-downloads.html)
+[macOS](https://www.apple.com/macos)
 
 ### Unix
 
@@ -254,12 +250,6 @@ Server (Since 2019, Microsoft has dropped the "Server" part of the name, calling
 ## By Application
 
 ### Desktop
-
-#### BSD
-
-##### FreeBSD
-
-FuryBSD KDE
 
 #### Linux Distributions
 
@@ -272,7 +262,7 @@ Debian Stable
 
 #### UNIX
 
-Oracle Solaris
+macOS
 
 #### Unix
 
@@ -284,7 +274,7 @@ pfSense
 
 ### Internet of Things
 
-Raspbian Stable
+Raspberry Pi OS
 
 ### NAS
 
@@ -297,7 +287,6 @@ FreeNAS
 ##### FreeBSD
 
 * FreeBSD
-* FuryBSD KDE
 
 #### Linux Distributions
 
@@ -309,7 +298,7 @@ Server
 
 #### UNIX
 
-Oracle Solaris
+macOS
 
 #### Unix
 
@@ -329,6 +318,7 @@ OpenIndiana Hipster GUI
 # PDF Clients
 
 * [Adobe Reader DC](https://get.adobe.com/reader/) (Windows)
+* [Sumatra PDF](https://www.sumatrapdfreader.org/free-pdf-reader)
 * [Xodo](https://play.google.com/store/apps/details?id=com.xodo.pdf.reader&hl=en) (Android)
 
 # PDF Editors 
@@ -346,13 +336,6 @@ OpenIndiana Hipster GUI
 ## Desktop
 
 [Reddit Enhancement Suite](https://redditenhancementsuite.com/) (Edge, Chrome, Firefox, Opera)
-
-## Mobile
-
-Due to real-time notifications and chat being 1st party app exclusive features, I'd recommend running the latter along with a 3rd party app.
-
-* [Reddit Official](https://www.reddit.com/mobile/download) (Android, iOS)
-* [Boost for Reddit](http://boostforreddit.com/) - **WARNING:** Boost appears to use a deprecated Reddit Markdown version, which results in list and code formatting issues
 
 # Remote Desktop
 
@@ -416,10 +399,6 @@ Don't use anything other than Mechanical unless you absolutely have to. Everythi
 # Videoconferencing
 
 [Zoom](https://zoom.us) (Android, iOS, macOS, Windows)
-
-# Virtual Webcam
-
-[OBS-VirtualCam](https://github.com/Fenrirthviti/obs-virtual-cam) (Windows)
 
 # Volume Spanners
 
