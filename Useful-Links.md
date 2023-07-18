@@ -489,6 +489,10 @@ Pretty much anything that requires `sudo` needs to be put here:
 
 [Eraser](http://eraser.heidi.ie/)
 
+# Display Managers
+
+[How to Check if You are Using Wayland or Xorg?](https://itsfoss.com/check-wayland-or-xorg/)
+
 # Disqus
 
 [What HTML tags are allowed within comments](https://help.disqus.com/en/articles/1717235-what-html-tags-are-allowed-within-comments)
