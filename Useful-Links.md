@@ -522,6 +522,10 @@ Pretty much anything that requires `sudo` needs to be put here:
 
 [A Plug-and-Play Microgrid for Rooftop Solar](https://spectrum.ieee.org/green-tech/solar/a-plugandplay-microgrid-for-rooftop-solar) - An excellent description of the power quality/power factor issues inherent in renewable energy sources, and how to overcome them
 
+# Energy
+
+[Electricity Data Explorer](https://ember-climate.org/data/data-tools/data-explorer/)
+
 # Ethernet
 
 ## How to connect pre-wired Ethernet ports
