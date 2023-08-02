@@ -933,6 +933,7 @@ Recreate initramfs: `update-initramfs -u -k all`
 * [Basic Linux Commands](https://linuxize.com/post/basic-linux-commands/)
 * Documentation parody: [You Figure It Out](https://www.youtube.com/watch?v=ZZtu6c_c3W8)
 * [GitStats](https://phoronix.com/misc/linux-eoy2019/authors.html)
+* [`hier` man page](https://linux.die.net/man/7/hier) (this describes the Linux filesystem hierarchy)
 * [How To Add/Remove A Software Repository In Linux?](https://www.explorelinux.com/how-to-add-remove-a-software-repository-in-linux)
 * [How to Remove (Delete) Directory in Linux](https://linuxize.com/post/remove-directory-linux/)
 * [Linux Boot Process: What You Should Know](https://www.maketecheasier.com/linux-boot-process/)
