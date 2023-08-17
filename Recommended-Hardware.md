@@ -261,6 +261,10 @@ If you don't need 1:1 display mode or controls on the front bezel, get the [VP27
 
 Bosch [GLM 50 C](https://www.boschtools.com/us/en/boschtools-ocs/laser-measures-glm-50-c-128522-p/) or [GLM 50 CX](https://www.boschtools.com/us/en/boschtools-ocs/laser-measures-glm-50-cx-128524-p/) - Despite the different names, [these are the same product](https://www.amazon.com/ask/questions/Tx130NLKLB05HWY)
 
+# Locks
+
+[Smart Keeper](https://smartkeeper.us/) - This is the only physical port locking solution I'm aware of
+
 # Microphones
 
 [Shure MV7 Podcast Microphone](https://www.shure.com/en-US/products/microphones/mv7)
