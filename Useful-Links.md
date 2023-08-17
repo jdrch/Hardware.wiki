@@ -4,6 +4,10 @@
 
 [Advanced Configuration and Power Interface (ACPI) Specification](https://uefi.org/specs/ACPI/6.4/index.html)
 
+# Advertising
+
+[Ban Targeted Advertising? An Empirical Investigation of the Consequences for App Development](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.4726)
+
 # AMOLED
 
 [No, “AMOLED Black” Does NOT Save More Battery Than Dark Gray](https://www.xda-developers.com/amoled-black-vs-gray-dark-mode/)
