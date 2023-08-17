@@ -960,6 +960,10 @@ chmod 700 FileOrFolderPath
 
 If the mouse wheel scroll functionality randomly stops working, disable smooth scrolling in Logitech Options
 
+# Lossless audio
+
+[ABX High Fidelity Test - Spotify HQ edition](http://abx.digitalfeed.net/spotify-hq.html)
+
 # LTO-8 
 
 * [Backwards compatibility](https://www.lto.org/solutions/benefits/compatibility/)
