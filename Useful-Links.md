@@ -969,6 +969,10 @@ If the mouse wheel scroll functionality randomly stops working, disable smooth s
 * [Backwards compatibility](https://www.lto.org/solutions/benefits/compatibility/)
 * [Recommended models](https://github.com/jdrch/Hardware/wiki/Recommended-Hardware#internal)
 
+# macOS
+
+[How To Update macOS Using Command Line Terminal](https://www.cyberciti.biz/faq/apple-mac-os-x-update-softwareupdate-bash-shell-command/)
+
 # `mail`
 
 * [How to delete mail](https://forums.freebsd.org/threads/how-to-delete-mails.4544/)
