@@ -111,16 +111,18 @@ Where `X.Y` is the LineageOS version you’re using, e.g. 16.0. You should see a
 
 [Some Macs are getting fewer updates than they used to. Here’s why it’s a problem](https://arstechnica.com/gadgets/2022/07/some-macs-are-getting-fewer-updates-than-they-used-to-heres-why-its-a-problem/)
 
-# Apple macOS
+## macOS
 
-## Applications
+[How To Update macOS Using Command Line Terminal](https://www.cyberciti.biz/faq/apple-mac-os-x-update-softwareupdate-bash-shell-command/)
 
-### How to find out whether an application targets Intel, iOS, etc.
+### Applications
+
+#### How to find out whether an application targets Intel, iOS, etc.
 
 1. `System Settings` -> `General` -> `About` -> `System Report` -> `Software` -> `Applications`
 2. Look at the `Kind` column
 
-## Time Machine
+#### Time Machine
 
 [Network Time Machine Backups: Moving on from the Time Capsule](https://tidbits.com/2022/01/14/network-time-machine-backups-moving-on-from-the-time-capsule/)
 
@@ -968,10 +970,6 @@ If the mouse wheel scroll functionality randomly stops working, disable smooth s
 
 * [Backwards compatibility](https://www.lto.org/solutions/benefits/compatibility/)
 * [Recommended models](https://github.com/jdrch/Hardware/wiki/Recommended-Hardware#internal)
-
-# macOS
-
-[How To Update macOS Using Command Line Terminal](https://www.cyberciti.biz/faq/apple-mac-os-x-update-softwareupdate-bash-shell-command/)
 
 # `mail`
 
