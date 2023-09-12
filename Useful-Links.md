@@ -113,8 +113,6 @@ Where `X.Y` is the LineageOS version you’re using, e.g. 16.0. You should see a
 
 ## macOS
 
-[How To Update macOS Using Command Line Terminal](https://www.cyberciti.biz/faq/apple-mac-os-x-update-softwareupdate-bash-shell-command/)
-
 ### Applications
 
 #### How to find out whether an application targets Intel, iOS, etc.
