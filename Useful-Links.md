@@ -1642,6 +1642,10 @@ https://www.smartmontools.org/wiki/TocDoc
 
 [Runs FreeBSD 12](https://www.reddit.com/r/PS5/comments/juggo1/has_anyone_done_an_nmap_scan_of_the_ps5_to/)
 
+# Space Colonization
+
+[What would it take to build a self-sustaining astronaut ecosystem on Mars?](https://arstechnica.com/science/2023/09/what-would-it-take-to-build-a-self-sustaining-astronaut-ecosystem-on-mars/)
+
 # Space Travel
 
 ## Landing
