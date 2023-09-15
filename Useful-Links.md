@@ -2098,7 +2098,6 @@ For the Ethernet, MoCA, and Powerline solutions: depending on your situation you
 
 # ZFS 
 
-* [Aaron Toponce's ZFS guide](https://pthree.org/2012/04/17/install-zfs-on-debian-gnulinux/)
 * [Feature Matrix](https://zgrep.org/zfs.html)
 * [Latest OpenZFS development status and relationship among projects](https://drive.google.com/file/d/197jS8_MWtfdW2LyvIFnH58uUasHuNszz/view)
 * [Linus Torvalds recommends against ZFS (on Linux)](https://www.realworldtech.com/forum/?threadid=189711&curpostid=189841)
