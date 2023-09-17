@@ -702,4 +702,7 @@ Per [Tripp-Lite](https://blog.tripplite.com/line-interactive-vs-on-line-ups-syst
 
 # Webcam
 
-[Logitech Brio Ultra HD Pro Webcam](https://www.logitech.com/en-us/product/brio) - This is the only widely available webcam from a reputable brand to support Windows Hello, so if you have a desktop you want foolproof, secure facial recognition access to, this is the ticket. 
+The following support Windows Hello:
+
+* [Lenovo Performance FHD Webcam](https://www.lenovo.com/us/en/p/accessories-and-software/webcams-and-video/webcams-&-video_webcams/4xc1d66055)
+* [Logitech Brio Ultra HD Pro Webcam](https://www.logitech.com/en-us/product/brio) 
