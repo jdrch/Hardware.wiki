@@ -113,6 +113,8 @@ Where `X.Y` is the LineageOS version you’re using, e.g. 16.0. You should see a
 
 ## macOS
 
+[macOS: Who's Behind This Network Connection?](https://isc.sans.edu/diary/rss/30160)
+
 ### Applications
 
 #### How to find out whether an application targets Intel, iOS, etc.
