@@ -253,6 +253,10 @@ If you don't need 1:1 display mode or controls on the front bezel, get the [VP27
 * [Arozzi Green Screen](https://arozzi.com/product/green-screen/)
 * [Logitech Green Screen](https://www.logitech.com/en-us/products/webcams/green-screen-portable-background.952-000076.html)
 
+# Laptop Sleeves
+
+[Samsonite Aramon NXT](https://shop.samsonite.com/accessories/portfolios-%26-laptop-sleeves/?srule=price-low-to-high&start=0&sz=5)
+
 # Laptop Stands
 
 [Uncaged Ergonomics WorkEZ Executive](https://uncagedergonomics.com/workez-executive/)
