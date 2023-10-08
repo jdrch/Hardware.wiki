@@ -621,13 +621,19 @@ Use `sudo -i` instead
 
 [Creating releases](https://help.github.com/en/articles/creating-releases)
 
-# Google Calendar
+# Google 
+
+## Calendar
 
 [How to sync ALL shared Google Calendars to Windows 10 Calendar app](https://calendar.google.com/calendar/syncselect)
 
-# Google Messages
+## Messages
 
 [Messages Community](https://support.google.com/messages/community)
+
+## Pixel
+
+[Learn when you'll get software updates on Google Pixel phones](https://support.google.com/pixelphone/answer/4457705?hl=en)
 
 # GORE-TEX
 
