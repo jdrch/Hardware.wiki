@@ -1656,6 +1656,10 @@ https://www.smartmontools.org/wiki/TocDoc
 
 # Space Travel
 
+## Astrogation
+
+[The Astrogator's Guild](https://astrogatorsguild.com/)
+
 ## Landing
 
 [How to Land on a Planet Safely](https://publishing.aip.org/publications/latest-content/how-to-land-on-a-planet-safely/)
