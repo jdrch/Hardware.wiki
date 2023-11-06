@@ -1516,6 +1516,10 @@ Run:
 
 [Markdown syntax](https://www.reddit.com/wiki/markdown)
 
+# Reddit Enhancement Suite
+
+[How to set up Reddit Enhancement Suite on Firefox](https://www.reddit.com/r/Enhancement/comments/14kld1m/comment/k84t4h6/?utm_source=reddit&utm_medium=web2x&context=3)
+
 # ReFS
 
 [ReFS integrity streams](https://docs.microsoft.com/en-us/windows-server/storage/refs/integrity-streams)
