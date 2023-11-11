@@ -580,6 +580,10 @@ Use `sudo -i` instead
 * Run `# dnf install exim`
 * `# newaliases`
 
+## How to prevent laptop suspension when lid is closed
+
+Do [this](https://discussion.fedoraproject.org/t/prevent-suspend-when-lid-close-in-fedora-37/76425) and [this](https://discussion.fedoraproject.org/t/prevent-suspend-when-lid-close-in-fedora-37/76425/4)
+
 # `find`
 
 ## Syntax
