@@ -621,6 +621,8 @@ Do [this](https://discussion.fedoraproject.org/t/prevent-suspend-when-lid-close-
 
 [Playing Around With The Fuchsia Operating System](https://blog.quarkslab.com/playing-around-with-the-fuchsia-operating-system.html)
 
+# [`fwupd`](https://wiki.archlinux.org/title/fwupd)
+
 # Github
 
 [Creating releases](https://help.github.com/en/articles/creating-releases)
