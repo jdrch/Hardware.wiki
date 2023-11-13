@@ -1315,6 +1315,13 @@ Needs the following line:
 * [Copying NTFS permissions between folders](https://confidentialfiles.wordpress.com/2014/03/13/copying-ntfs-permissions-between-folders/)
 * [Why you should avoid using open source NTFS implementations](https://www.reddit.com/r/DataHoarder/comments/pgt4ro/ubuntu_ntfs_to_exfat_missing_files_post_transfer/hbgayez/?utm_source=reddit&utm_medium=web2x&context=3)
 
+# NTP
+
+Combine the below to set up:
+
+* [How to set up NTP Server and Client on Debian 11](https://vitux.com/how-to-setup-ntp-server-and-client-on-debian-11/)
+* [How to Install NTP Server and Client(s) on Raspberry Pi with Ubuntu Mate](https://rishabhdevyadav.medium.com/how-to-install-ntp-server-and-client-s-on-ubuntu-18-04-lts-f0562e41d0e1)
+
 # OBS Studio
 
 [How to set up background replacement with a physical green screen and a virtual camera that can be used in other apps](https://www.reddit.com/r/streaming/comments/k9uhsu/are_there_any_virtual_camera_apps_that_explicitly/)
@@ -2146,6 +2153,13 @@ For the Ethernet, MoCA, and Powerline solutions: depending on your situation you
 ## How to clone an all-ZFS boot HDD
 
 `# zfs send -R` replicates everything, including all properties you need to make the target system bootable
+
+# zsh
+
+* [13 Prompt Expansion](https://zsh.sourceforge.io/Doc/Release/Prompt-Expansion.html#Prompt-Expansion)
+* [How to Customize the zsh Prompt in the macOS Terminal](https://www.makeuseof.com/customize-zsh-prompt-macos-terminal/)
+* [Linux: zsh Prompt Setup](http://xahlee.info/linux/zsh_prompt_setup.html)
+* [Moving to zsh, part 6 – Customizing the zsh Prompt](https://scriptingosx.com/2019/07/moving-to-zsh-06-customizing-the-zsh-prompt/)
 
 # `zfsnap`
 
