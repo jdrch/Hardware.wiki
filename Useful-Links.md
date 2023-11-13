@@ -1514,6 +1514,7 @@ Run:
 
 # Raspberry Pi OS
 
+* [Adding a Real Time Clock (RTC) to the Raspberry Pi](https://pimylifeup.com/raspberry-pi-rtc/)
 * [Backup a running Raspberry Pi over the network](https://blog.networkprofile.org/backup-a-running-raspberry-pi-to-truenas-or-any-smb-share/)
 * [How to enable X11 forwarding for GUI apps launched with `sudo`](https://www.raspberrypi.org/forums/viewtopic.php?p=1623628#p1623628)
 * [What is actually on your Raspberry Pi SD Card?](https://thepihut.com/blogs/raspberry-pi-tutorials/34243716-what-is-actually-on-your-raspberry-pi-sd-card) (Raspberry Pi OS directory structure)
