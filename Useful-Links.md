@@ -1886,8 +1886,9 @@ All other things that do not fit into the above 3 categories
 
 ### Controller
 
-* [Transition from MongoDB](https://community.ui.com/user/di3/f30234be-4be5-45e5-abf9-a4c2320f7080) in version 5.13.x
 * [EOL Definitions](https://community.ui.com/questions/Announcement-EOL-for-some-UniFi-AP-models/65487283-ce9d-49f4-85b9-b6aa54659ef7)
+* [Installing the UniFi Controller on the Raspberry Pi](https://pimylifeup.com/rasberry-pi-unifi/)
+* [Migration between instances](https://dev.to/jdrch/how-to-migrate-unifi-controller-from-a-debian-11-on-a-raspberry-pi-3b-to-debian-12-on-a-4b-2mg4)
 
 ### Cloud Key
 
