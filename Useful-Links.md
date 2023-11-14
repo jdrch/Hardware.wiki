@@ -2109,6 +2109,10 @@ For the Ethernet, MoCA, and Powerline solutions: depending on your situation you
 * [AMD](https://docs.microsoft.com/en-us/windows-hardware/design/minimum/supported/windows-11-supported-amd-processors)
 * [Intel](https://docs.microsoft.com/en-us/windows-hardware/design/minimum/supported/windows-11-supported-intel-processors)
 
+# WireGuard
+
+[Setting Up a WireGuard Raspberry Pi VPN Server](https://www.wundertech.net/setup-wireguard-on-a-raspberry-pi-vpn-setup-tutorial/)
+
 # Wireless Charging
 
 [Wirless charging uses 47% more power than wired charging](https://onezero.medium.com/wireless-charging-is-a-disaster-waiting-to-happen-48afdde70ed9)
