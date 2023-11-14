@@ -130,7 +130,7 @@ Where `X.Y` is the LineageOS version you’re using, e.g. 16.0. You should see a
 
 * [Fixing “The following packages have been kept back” Error While Updating Ubuntu and Debian-based Linux Distributions](https://itsfoss.com/following-packages-have-been-kept-back/)
 * [How to clean up sources](https://askubuntu.com/a/762815/932418)
-* How to find a package's installed dependencies: `# apt-cache rdepends --installed PackageName`. For soft dependencies (which may or may not be already installed) use `# apt show PackageName`
+* How to find a packages that depend on a given `PackageName`: `# apt-cache rdepends --installed PackageName`. For soft dependencies (which may or may not be already installed) use `# apt show PackageName`
 * How to fix `Key is stored in legacy trusted.gpg keyring` warning: `# cp /etc/apt/trusted.gpg /etc/apt/trusted.gpg.d`
 
 # Aquantia
