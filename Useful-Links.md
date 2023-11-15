@@ -2109,9 +2109,15 @@ For the Ethernet, MoCA, and Powerline solutions: depending on your situation you
 * [AMD](https://docs.microsoft.com/en-us/windows-hardware/design/minimum/supported/windows-11-supported-amd-processors)
 * [Intel](https://docs.microsoft.com/en-us/windows-hardware/design/minimum/supported/windows-11-supported-intel-processors)
 
+# Windows Subsystem for Linux (WSL)
+
+[Automatically update WSL distributions using the Windows Scheduler](https://www.meziantou.net/automatically-update-a-wsl-distribution.htm)
+
 # WireGuard
 
-[Setting Up a WireGuard Raspberry Pi VPN Server](https://www.wundertech.net/setup-wireguard-on-a-raspberry-pi-vpn-setup-tutorial/)
+* [Setting Up a WireGuard Raspberry Pi VPN Server](https://www.wundertech.net/setup-wireguard-on-a-raspberry-pi-vpn-setup-tutorial/)
+* [Why you should not use WireGuard](https://dev.to/jdrch/why-should-not-use-wireguard-20fb)
+
 
 # Wireless Charging
 
