@@ -629,6 +629,10 @@ Do [this](https://discussion.fedoraproject.org/t/prevent-suspend-when-lid-close-
 
 # Google 
 
+## App Passwords
+
+[Sign in with app passwords](https://support.google.com/accounts/answer/185833)
+
 ## Calendar
 
 [How to sync ALL shared Google Calendars to Windows 10 Calendar app](https://calendar.google.com/calendar/syncselect)
