@@ -1920,7 +1920,7 @@ All other things that do not fit into the above 3 categories
 
 # `unattended-upgrades`
 
-[GitHub](https://github.com/mvo5/unattended-upgrades)
+[GitHub](https://github.com/mvo5/unattended-upgrades). Run `sudo dpkg-reconfigure unattended-upgrades` to enable it.
 
 # UNIX
 
