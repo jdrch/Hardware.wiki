@@ -2119,6 +2119,12 @@ For the Ethernet, MoCA, and Powerline solutions: depending on your situation you
 
 [Automatically update WSL distributions using the Windows Scheduler](https://www.meziantou.net/automatically-update-a-wsl-distribution.htm)
 
+# `winget`
+
+## How to find out where packages are installed
+
+`winget --info`
+
 # WireGuard
 
 * [Setting Up a WireGuard Raspberry Pi VPN Server](https://www.wundertech.net/setup-wireguard-on-a-raspberry-pi-vpn-setup-tutorial/)
