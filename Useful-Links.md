@@ -1452,6 +1452,7 @@ Run:
 
 # PowerShell
 
+* [How do I customize my PowerShell prompt (colour and text)?](https://stackoverflow.com/questions/61073160/how-do-i-customize-my-powershell-prompt-colour-and-text)
 * How to run an executable
   * `./ExecutableFileName`
 
