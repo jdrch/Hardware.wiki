@@ -1640,15 +1640,15 @@ Often, the best fix for a malfunctioning task is to completely delete it, then r
 * [Place `set -u` just below the shebang of each script](https://towardsdatascience.com/this-will-make-you-a-command-line-ninja-93a51cdb16b1) (or at the top of the script if there's no shebang)
 * [Try It Online](https://tio.run/#) - Test code snippets with inputs and arguments online for many languages
 
-# Sexual assault
-
-[Crying Rape](https://slate.com/human-interest/2014/09/false-rape-accusations-why-must-we-pretend-they-never-happen.html)
-
 # Science fiction
 
 ## Hard
 
 [Atomic Rockets](http://projectrho.com/public_html/rocket/)
+
+# Sexual assault
+
+[Crying Rape](https://slate.com/human-interest/2014/09/false-rape-accusations-why-must-we-pretend-they-never-happen.html)
 
 # Signal transmission speeds
 
@@ -1749,6 +1749,14 @@ This is the speedtest your ISP is most likely to believe. They're not entirely w
 * [A Study of SSD Reliability in Large Scale Enterprise Storage Deployments](https://www.usenix.org/system/files/fast20-maneas.pdf)
 * [The SSD Endurance Experiment: They’re all dead](https://techreport.com/review/27909/the-ssd-endurance-experiment-theyre-all-dead/)
 * [Some Observations on SSD Bit Rot](https://www.dropbox.com/sh/30hr2cd0rsu17a8/AACsr0shX7IiHjk9Ze4m8QkMa?dl=0)
+
+# SSH
+
+## How to set up SSH server on Windows
+
+1. Follow these [instructions](https://learn.microsoft.com/en-us/windows-server/administration/openssh/openssh_install_firstuse?tabs=powershell#install-openssh-for-windows)
+2. Set the desired default shell. For PowerShell 7.x, run: `New-ItemProperty -Path "HKLM:\SOFTWARE\OpenSSH" -Name DefaultShell -Value "C:\Program Files\PowerShell\7\pwsh.exe" -PropertyType String -Force`
+3. If you're not on a domain, SSH into the server using `user@hostname` or `user@ip_address`
 
 # STEM
 
