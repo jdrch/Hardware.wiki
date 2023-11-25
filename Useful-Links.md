@@ -1822,6 +1822,14 @@ curl -L https://download.teamviewer.com/download/linux/signature/TeamViewer2017.
 * [Backing up Termux](https://wiki.termux.com/wiki/Backing_up_Termux)
 * [Package Management](https://wiki.termux.com/wiki/Package_Management)
 
+## How to set up on Android 14
+
+* Download & install [F-Droid](https://f-droid.org/en/docs/Get_F-Droid/)
+* Install [Termux](https://f-droid.org/en/packages/com.termux/)
+* The 1st time you open Termux, [run](https://www.reddit.com/r/termux/comments/145b42o/comment/jnkirau/?utm_source=reddit&utm_medium=web2x&context=3) `chmod 400 $PREFIX/libexec/termux-am/am.apk`
+* Run `termux-setup-storage`. If the command appears to not complete (the prompt doesn't return), exit and restart Termux
+* Check for the existence of the `~/storage` folder. All the phone's internal common storage folders are mounted there
+
 ## Termux:Tasker
 
 * [ Google Play to F-Droid Migration & Setup of Termux, Termux:Tasker, & Termux:Styling](https://dev.to/jdrch/google-play-to-f-droid-migration-setup-of-termux-termux-tasker-termux-styling-503g)
