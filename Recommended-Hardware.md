@@ -666,7 +666,7 @@ Per [Tripp-Lite](https://blog.tripplite.com/line-interactive-vs-on-line-ups-syst
     * [C LCD 120V with SmartConnect](https://www.apc.com/shop/us/en/products/APC-Smart-UPS-C-1500VA-LCD-120V-with-SmartConnect/P-SMC1500C)
     * [LCD 120V with SmartConnect](https://www.apc.com/shop/us/en/products/APC-Smart-UPS-1500VA-LCD-120V-with-SmartConnect/P-SMT1500C)
   * [Smart-UPS Online](https://www.apc.com/shop/us/en/categories/power/uninterruptible-power-supply-ups-/network-and-server/smart-ups-on-line/N-pgx5ae)
-* [Tripp-Lite](https://www.tripplite.com/products/ups-battery-backup~11) (search that page for "sine" and "on-line" as Tripp-Lite doesn't breakout sine wave units)
+* [Tripp-Lite by Eaton](https://tripplite.eaton.com/products/ups-battery-backup~11) (search that page for "sine" and "on-line" as Tripp-Lite doesn't breakout sine wave units)
 * [N1C Technologies](https://lithium-ion-ups.com/product-category/120v/)
 * [EATON UPS Systems](https://eaton-upssystems.com/shop/?product_cat=single-phase&source_id=75&source_tax=product_cat&filter_topology=onlineconversion)
 * [GE UPS Systems](https://ge-upssystems.com/single-phase/)
