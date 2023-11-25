@@ -1455,6 +1455,7 @@ Run:
 * [How do I customize my PowerShell prompt (colour and text)?](https://stackoverflow.com/questions/61073160/how-do-i-customize-my-powershell-prompt-colour-and-text)
 * How to run an executable
   * `./ExecutableFileName`
+* [Profile types and locations](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_profiles?view=powershell-7.4#profile-types-and-locations)
 
 # Prepping
 
