@@ -37,7 +37,8 @@ Note: I haven't used everything on this list. Some of these products are simply 
 
 # Body Composition Monitors
 
-[Omron Body Composition Monitor And Scale With Seven Fitness Indicators](https://omronhealthcare.com/products/body-composition-monitor-scale-seven-indicators-hbf514c/)
+* [Omron Body Composition Monitor And Scale With Seven Fitness Indicators](https://omronhealthcare.com/products/body-composition-monitor-scale-seven-indicators-hbf514c/)
+* [Withings Body Smart](https://www.withings.com/us/en/body-smart)
 
 # Cabinets
 
@@ -77,6 +78,9 @@ Custom prebuilt PCs using Fractal cases can be bought from [AVADirect](https://w
     * [HDD Tray kit – Type-B (2-pack)](https://www.fractal-design.com/products/accessories/mounting/hdd-kit-type-b-2-pack/)
 
 ## Rackmount (# of 3.5" HDDs || Max # & type of AICs)
+
+* 45HomeLab
+  * [HL15](https://store.45homelab.com/configure/hl15)
 
 * [Advantech](https://www.advantech.com/products/server-chassis/sub_214580ab-268b-4b3c-b02e-0c5d94d0ca14)
   * [2U Chassis](https://www.advantech.com/products/2u-chassis/sub_4u_industrial_server)
