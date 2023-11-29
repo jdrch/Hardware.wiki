@@ -557,6 +557,7 @@ If there is no junction box in step 1, then detach the wall plates from the wall
 # EVs
 
 * [Digging deeper into how temperature and speed impact EV range](https://www.geotab.com/blog/ev-range-impact-of-speed-and-temperature/)
+* [EVs have 79% more reliability problems than gas cars, says Consumer Reports](https://arstechnica.com/cars/2023/11/evs-have-79-more-reliability-problems-than-gas-cars-says-consumer-reports/)
 * [EVs to avoid if you want to dodge battery replacements that can cost up to $20,000](https://www.businessinsider.com/electric-car-battery-models-replaced-most-often-nissan-tesla-2023-3)
 
 # `exim4`
