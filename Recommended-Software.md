@@ -28,7 +28,7 @@
 * [Back In Time](https://github.com/bit-team/backintime) (Linux)
 * [Duplicati](https://www.duplicati.com/) (Windows & more)
 * [Restic](https://restic.net/) (FreeBSD, Linux, OpenIndiana, Windows)
-* [rpi-clone](https://github.com/billw2/rpi-clone) (Linux)
+* ~~[rpi-clone](https://github.com/billw2/rpi-clone) (Linux)~~ This doesn't work with Raspberry Pi OS 12+ and appears to have been abandoned
 * [Syncback Freeware](https://www.2brightsparks.com/freeware/freeware-hub.html) (Windows)
 * [System Restore](https://docs.microsoft.com/en-us/windows/win32/sr/system-restore-reference) (Windows)
 * [TWRP](https://twrp.me) (Android)
@@ -170,7 +170,7 @@ There are many people who swear by `rsync`, but I find it obtuse to use, so it's
 
 # Network Discovery
 
-[RunZero Community Edition](https://www.runzero.com/)
+[RunZero Community Edition](https://www.runzero.com/) (Linux, Windows)
 
 # Notekeepers
 
