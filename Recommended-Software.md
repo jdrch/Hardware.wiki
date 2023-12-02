@@ -170,7 +170,7 @@ There are many people who swear by `rsync`, but I find it obtuse to use, so it's
 
 # Network Discovery
 
-[Rumble Starter](https://www.rumble.run/)
+[RunZero Community Edition](https://www.runzero.com/)
 
 # Notekeepers
 
