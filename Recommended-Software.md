@@ -53,7 +53,7 @@ There are many people who swear by `rsync`, but I find it obtuse to use, so it's
 
 * [All-In-One Calculator](https://play.google.com/store/apps/details?id=all.in.one.calculator&hl=en_US) (Android)
 * Calculator (Windows)
-* [Calculator with History Tape](https://apps.apple.com/us/app/calculator-with-history-tape/id1458457890 (iOS)
+* [Calculator with History Tape](https://apps.apple.com/us/app/calculator-with-history-tape/id1458457890) (iOS)
 
 # Calendars
 
