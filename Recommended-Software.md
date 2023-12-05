@@ -70,6 +70,7 @@ There are many people who swear by `rsync`, but I find it obtuse to use, so it's
 * [Discord](https://discordapp.com) (Android, iOS, Linux, macOS, web, Windows)
 * [Slack](https://slack.com/) (Android, iOS, macOS, web, Windows)
 * [Telegram](https://telegram.org/) (Android, FreeBSD, iOS, Linux, macOS, web, Windows)
+  * [Themes](https://telegra.ph/Amoled-Black-Theme-Hub-05-23)
 
 # Computational Fluid Dynamics Solvers
 
