@@ -144,6 +144,7 @@ There are many people who swear by `rsync`, but I find it obtuse to use, so it's
 * [IPTV Smarters Pro](https://www.iptvsmarters.com/) (Android, iOS) **WARNING**: Although this app is available for other platforms, I can recommend it on mobile only
 * [MyIPTV Player](https://www.microsoft.com/en-us/p/myiptv-player/9pjj2nmbf0tr) (Xbox)
 * [ProgTV](https://www.progdvb.com/index/progtv/progtv-win) (Windows)
+* [Televizo](https://televizo.net/) (Android)
 
 # Media Players
 
