@@ -8,6 +8,10 @@
 
 [Ban Targeted Advertising? An Empirical Investigation of the Consequences for App Development](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.4726)
 
+# Amazon Kindle
+
+[How to send books to your Kindle — even if they’re not from Amazon](https://www.theverge.com/23842102/kindle-amazon-import-files-epub)
+
 # AMOLED
 
 [No, “AMOLED Black” Does NOT Save More Battery Than Dark Gray](https://www.xda-developers.com/amoled-black-vs-gray-dark-mode/)
