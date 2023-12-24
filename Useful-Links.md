@@ -1462,6 +1462,17 @@ Run:
   * `./ExecutableFileName`
 * [Profile types and locations](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_profiles?view=powershell-7.4#profile-types-and-locations)
 
+# How to handle spaces in paths
+
+Unlike Unix-like OSes, which enclose an entire path containing spaces in quotes, PowerShell syntax encloses only the folders with spaces, e.g. `C:\'Program Files'\'Far Manager'\far.exe`
+
+# How to set an alias for an executable
+
+1. Use [this syntax](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/set-alias?view=powershell-7.4#example-4-create-an-alias-to-an-executable-file)
+2. Add the command to your PowerShell profile file (see customization instructions above for location thereof)
+3. Save the profile file
+4. Relaunch PowerShell. The alias should now work
+
 # Prepping
 
 [Disaster planning for regular folks](https://lcamtuf.coredump.cx/prep/index-old.shtml)
@@ -1777,6 +1788,22 @@ This is the speedtest your ISP is most likely to believe. They're not entirely w
 
 * [Why and When To Use Plenum Rated (CMP) Cable](https://www.waveform.com/a/b/guides/plenum-cable-why-and-when)
 * [When you need plenum cable](https://www.reddit.com/r/homelab/comments/ejkrrq/using_solid_core_cat6_cable_with_ip_security/fczrxbs/)
+
+# Sublime Text
+
+* [How to fix Package Control not showing up after being installed](https://forum.sublimetext.com/t/no-package-control-after-updating-to-sublime-text-4/57679/16)
+
+## How to install packages
+
+1. [Install Package Control](https://packagecontrol.io/installation)
+2. Launch the command palette: `Ctrl` + `Shift` + `P`
+3. Search for `Install`
+4. Highlight `Package Control: Install Package`
+5. Press `Enter`
+6. Enter the name of the package you want to install
+7. Press `Enter`
+
+The package will now install
 
 # `sudo`
 
