@@ -572,6 +572,10 @@ If there is no junction box in step 1, then detach the wall plates from the wall
 
 [Effects of Grill Patterns on Fan Performance/Noise](https://www.pugetsystems.com/labs/articles/Effects-of-Grill-Patterns-on-Fan-Performance-Noise-107/)
 
+# Far Manager
+
+[Far 3 Keyboard Shortcuts](https://cheatography.com/alexzaitzev/cheat-sheets/far-3/)
+
 # Fedora
 
 ## How to `su`
