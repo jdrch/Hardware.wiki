@@ -1762,7 +1762,8 @@ This is the speedtest your ISP is most likely to believe. They're not entirely w
 
 1. Follow these [instructions](https://learn.microsoft.com/en-us/windows-server/administration/openssh/openssh_install_firstuse?tabs=powershell#install-openssh-for-windows)
 2. Set the desired default shell. For PowerShell 7.x, run: `New-ItemProperty -Path "HKLM:\SOFTWARE\OpenSSH" -Name DefaultShell -Value "C:\Program Files\PowerShell\7\pwsh.exe" -PropertyType String -Force`
-3. If you're not on a domain, SSH into the server using `user@hostname` or `user@ip_address`
+3. (Optional) If you want to perform tasks that require admin privileges, you'll need to ensure each SSH session automtically starts with those by following [Step 1](https://docs.oracle.com/en//database/oracle/oracle-database/21/cwwin/verifying-user-privileges-to-update-remote-nodes.html#GUID-01436EC2-8470-40C2-AABB-5FA99C71EF0E)
+4. If you're not on a domain, SSH into the server using `user@hostname` or `user@ip_address`
 
 # STEM
 
@@ -2145,6 +2146,12 @@ For the Ethernet, MoCA, and Powerline solutions: depending on your situation you
 # `winget`
 
 * [How to uninstall app with winget command on Windows 11, 10](https://pureinfotech.com/uninstall-app-winget-windows-10/)
+
+## `apt` equivalents
+
+* `# apt update` = `> winget source update --name winget` or `winget source update winget` (Requires starting SSH session with admin privileges. Follow [Step 1](https://docs.oracle.com/en//database/oracle/oracle-database/21/cwwin/verifying-user-privileges-to-update-remote-nodes.html#GUID-01436EC2-8470-40C2-AABB-5FA99C71EF0E) to set that up)
+* `# apt install packagename` = `> winget install -e -id packagename`
+* `# apt remove packagename` = `> winget remove -e -id packagename`
 
 ## How to find out where packages are installed
 
