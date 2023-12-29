@@ -383,7 +383,9 @@ Don't use anything other than Mechanical unless you absolutely have to. Everythi
 
 [World Time Buddy](https://www.worldtimebuddy.com/mobile-app) (Android, iOS)
 
-# Twitter Clients
+# ~~Twitter~~ X Clients
+
+Honestly, don't use this app/social network if you don't have to.
 
 * [Tweeten](https://tweetenapp.com) (Chrome, macOS, Windows)
 * Twitter (Android, iOS, web, [Windows](https://www.microsoft.com/en-us/p/twitter/9wzdncrfj140))
@@ -391,6 +393,14 @@ Don't use anything other than Mechanical unless you absolutely have to. Everythi
 # Two Factor Authentication App
 
 [Authy](https://authy.com/) (Android, iOS, Linux (snap), macOS, Windows) - A Chrome extension exists, but is no longer maintained or supported
+
+# Uninstallers
+
+## Windows
+
+When Windows' built-in uninstallation mechanisms don't work use:
+
+* [Wise Program Uninstaller](http://www.wisecleaner.com/wise-program-uninstaller.html)
 
 # Unit Converters
 
