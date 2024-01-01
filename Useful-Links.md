@@ -213,6 +213,16 @@ $ balooctl disable
 
 [Validate BP](https://www.validatebp.org)
 
+# BlueSky
+
+## How to create a feed
+
+[The Moderately Skilled Person’s Guide to Making a Bluesky Feed](https://www.paulmusgrave.info/the-moderately-skilled-persons-guide-to-making-a-bluesky-feed/) - This works for any list with a `did`, not just the Mute lists in the instructions.
+
+## How to create hyperlinks
+
+[Use Markdown syntax in the deck.blue app](https://www.youtube.com/watch?v=K2JPpSAyBqw).
+
 # Broadband
 
 [Fixed Broadband Deployment Data](https://broadband477map.fcc.gov/#/) (FCC broadband map)
