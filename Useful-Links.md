@@ -1810,6 +1810,7 @@ This is the speedtest your ISP is most likely to believe. They're not entirely w
 # Sublime Text
 
 * [How to fix Package Control not showing up after being installed](https://forum.sublimetext.com/t/no-package-control-after-updating-to-sublime-text-4/57679/16)
+* [How to install & enable OLED Color Scheme in Sublime Text](https://dev.to/jdrch/how-to-install-enable-oled-color-scheme-in-sublime-text-2lhe)
 
 ## How to install packages
 
