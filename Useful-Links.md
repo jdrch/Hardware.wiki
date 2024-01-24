@@ -1731,6 +1731,8 @@ https://www.smartmontools.org/wiki/TocDoc
 
 # Speed tests
 
+## [Bufferbloat and Internet Speed Test](https://www.waveform.com/tools/bufferbloat)
+
 ## [DSLReports.com](http://www.dslreports.com/speedtest)
 
 * This is the premier, most realistic internet connection diagnostic test online
