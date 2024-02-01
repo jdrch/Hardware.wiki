@@ -1685,6 +1685,10 @@ Often, the best fix for a malfunctioning task is to completely delete it, then r
 
 [Crying Rape](https://slate.com/human-interest/2014/09/false-rape-accusations-why-must-we-pretend-they-never-happen.html)
 
+# SharePoint
+
+[How to view all the SharePoint files you have access to](https://dev.to/jdrch/how-to-view-all-the-sharepoint-files-you-have-access-to-281)
+
 # Signal transmission speeds
 
 [Velocity Factors](https://en.wikipedia.org/wiki/Velocity_factor#Typical_velocity_factors) for various media
