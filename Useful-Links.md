@@ -103,6 +103,10 @@ Where `X.Y` is the LineageOS version you’re using, e.g. 16.0. You should see a
 
 [Import formats supported](https://www.reddit.com/r/ANSYS/comments/13f5vdi/whats_the_best_ecad_file_format_eg_odb_ipc2581/)
 
+# Antisemitism
+
+[What is antisemitism?](https://holocaustremembrance.com/resources/working-definition-antisemitism)
+
 # Apple
 
 ## iOS
