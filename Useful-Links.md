@@ -484,6 +484,10 @@ Pretty much anything that requires `sudo` needs to be put here:
 
 `$ cat /etc/debian_version`
 
+# Deep Learning
+
+[Deep Learning and Traditional Machine Learning: Choosing the Right Approach](https://www.mathworks.com/campaigns/offers/next/machine-learning-vs-deep-learning.html)
+
 # Dell
 
 ## BIOS updates using a USB stick
