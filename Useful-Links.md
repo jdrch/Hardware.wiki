@@ -109,6 +109,8 @@ Where `X.Y` is the LineageOS version you’re using, e.g. 16.0. You should see a
 
 # Apple
 
+[Manuals, Specs, and Downloads](https://support.apple.com/en-us/docs)
+
 ## iOS
 
 [FS Bookmarks: A Shortcut to Reopen Files and Folders Directly in the Files App](https://www.macstories.net/ios/fs-bookmarks-a-shortcut-to-reopen-files-and-folders-directly-in-the-files-app/)
