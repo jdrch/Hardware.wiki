@@ -1908,6 +1908,10 @@ curl -L https://download.teamviewer.com/download/linux/signature/TeamViewer2017.
 
 * [ Google Play to F-Droid Migration & Setup of Termux, Termux:Tasker, & Termux:Styling](https://dev.to/jdrch/google-play-to-f-droid-migration-setup-of-termux-termux-tasker-termux-styling-503g)
 
+# Thunderbolt
+
+[USB 4.0 vs Thunderbolt 4.0: Differences and Similarities](https://satechi.net/blogs/usb-4-0-vs-thunderbolt-4-0-differences-and-similarities)
+
 # Time Travel
 
 [Young physicist ‘squares the numbers’ on time travel](https://www.uq.edu.au/news/article/2020/09/young-physicist-squares-numbers%E2%80%99-time-travel) - An explanation of how to time travel without creating paradoxes
