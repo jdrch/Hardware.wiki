@@ -1745,6 +1745,10 @@ https://www.smartmontools.org/wiki/TocDoc
 
 [Realizing “2001: A Space Odyssey”: Piloted Spherical Torus Nuclear Fusion Propulsion](https://ntrs.nasa.gov/api/citations/20050160960/downloads/20050160960.pdf) (*Discovery II* design)
 
+# SpaceX
+
+[After Thursday’s flight, Starship is already the most revolutionary rocket ever built](https://arstechnica.com/space/2024/03/thursdays-starship-flight-provided-a-glimpse-into-a-future-of-abundant-access-to-space/)
+
 # Speed tests
 
 ## [Bufferbloat and Internet Speed Test](https://www.waveform.com/tools/bufferbloat)
