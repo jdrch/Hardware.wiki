@@ -2319,4 +2319,4 @@ For the Ethernet, MoCA, and Powerline solutions: depending on your situation you
 * `# apt update` = `# zypper ref`
 * `# apt dist-upgrade` = `# zypper dup`
 * `# apt clean` = `# zypper clean`
-* `# apt autoremove` = `# zypper packages --unneeded | awk -F'|' 'NR==0 || NR==1 || NR==2 || NR==3 || NR==4 {next} {print $3}' | grep -v Name | sudo xargs zypper remove --clean-deps`
+* `# apt autoremove` = `# zypper dup --remove-orphaned`
