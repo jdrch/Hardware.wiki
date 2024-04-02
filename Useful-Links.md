@@ -1403,6 +1403,10 @@ My OpenRC advice is to interact with it only:
 * [openSUSE Software](https://software.opensuse.org/package) (package search)
 * [Resilio Sync](https://help.resilio.com/hc/en-us/articles/206178924-Installing-Sync-package-on-Linux)
 
+## How to determine current release
+
+`$ cat /etc/*release`
+
 # OpenVPN
 
 [How to connect to the NETGEAR BR500 router using OpenVPN-GUI on Windows](https://dev.to/jdrch/how-to-connect-to-the-netgear-br500-router-using-openvpn-gui-41ld)
