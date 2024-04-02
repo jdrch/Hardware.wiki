@@ -167,6 +167,10 @@ You should find the driver download there. From what I've seen in various forum 
 * [Space Calc](https://space.geometrian.com/calcs/artificial-gravity.php)
 * [Targeting myostatin/activin A protects against skeletal muscle and bone loss during spaceflight](https://www.pnas.org/content/early/2020/09/01/2014716117)
 
+# Artificial Intelligence
+
+[AI Is a Lot of Work](https://www.theverge.com/features/23764584/ai-artificial-intelligence-data-notation-labor-scale-surge-remotasks-openai-chatbots)
+
 # Backup
 
 [Best practices for data protection](https://www.veeam.com/blog/best-practices-for-data-protection.html)
