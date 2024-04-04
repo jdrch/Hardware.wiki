@@ -169,7 +169,8 @@ You should find the driver download there. From what I've seen in various forum 
 
 # Artificial Intelligence
 
-[AI Is a Lot of Work](https://www.theverge.com/features/23764584/ai-artificial-intelligence-data-notation-labor-scale-surge-remotasks-openai-chatbots)
+* [AI Is a Lot of Work](https://www.theverge.com/features/23764584/ai-artificial-intelligence-data-notation-labor-scale-surge-remotasks-openai-chatbots)
+* [The fine art of human prompt engineering: How to talk to a person like ChatGPT](https://arstechnica.com/information-technology/2024/04/the-fine-art-of-human-prompt-engineering-how-to-talk-to-a-person-like-chatgpt/)
 
 # Backup
 
