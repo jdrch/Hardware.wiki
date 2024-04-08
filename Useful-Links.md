@@ -521,6 +521,10 @@ Pretty much anything that requires `sudo` needs to be put here:
 
 [Nightly Windows 64-but builds](https://binary-factory.kde.org/view/Windows%2064-bit/job/Digikam_Nightly_win64/) - If you're having trouble installing the stable release on Windows, try this instead
 
+# Discrimination
+
+[A Discrimination Report Card](https://bfi.uchicago.edu/insight/research-summary/a-discrimination-report-card/)
+
 # Disk Erasure
 
 ## Windows
