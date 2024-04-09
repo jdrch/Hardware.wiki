@@ -1635,6 +1635,10 @@ Unlike Unix-like OSes, which enclose an entire path containing spaces in quotes,
 * [Including and excluding files](https://restic.readthedocs.io/en/latest/040_backup.html#including-and-excluding-files)
 * [Scripting](https://restic.readthedocs.io/en/latest/075_scripting.html)
 
+# Right Wing
+
+[The genetic underpinnings of right-wing authoritarianism and social dominance orientation explain political attitudes beyond Big Five personality](https://onlinelibrary.wiley.com/doi/10.1111/jopy.12921)
+
 # Roku
 
 [Developer environment setup](https://developer.roku.com/docs/developer-program/getting-started/developer-setup.md)
