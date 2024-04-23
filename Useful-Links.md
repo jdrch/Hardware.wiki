@@ -399,6 +399,11 @@ Should be performed monthly. Put the following in the [root crontab](https://git
 * [Protean Electric’s In-Wheel Motors Could Make EVs More Efficient](https://spectrum.ieee.org/protean-electrics-inwheel-motors-could-make-evs-more-efficient)
 * [What's The Difference Between AWD and 4WD? | Why The Systems Are More Important Than The Terms](https://www.youtube.com/watch?v=cD4dNv-jBOY)
 
+## Maintenance
+
+* [Lowest maintenance cost brands over 10 years](https://www.consumerreports.org/cars/car-maintenance/the-cost-of-car-ownership-a1854979198/)
+* [Lowest maintenance cost brands over 5 years](https://www.reddit.com/r/cars/comments/1caegwi/comment/l0swr9o/)
+
 ## Sales 
 
 ### Numbers
