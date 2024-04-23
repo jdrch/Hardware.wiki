@@ -235,7 +235,8 @@ $ balooctl disable
 
 ## How to create a feed
 
-[The Moderately Skilled Person’s Guide to Making a Bluesky Feed](https://www.paulmusgrave.info/the-moderately-skilled-persons-guide-to-making-a-bluesky-feed/) - This works for any list with a `did`, not just the Mute lists in the instructions.
+* [The Moderately Skilled Person’s Guide to Making a Bluesky Feed](https://www.paulmusgrave.info/the-moderately-skilled-persons-guide-to-making-a-bluesky-feed/) - This works for any list with a `did`, not just the Mute lists in the instructions.
+* [Bluesky Crash Course: Labelers](https://from-over-the-horizon.ghost.io/bluesky-crash-course-labelers/)
 
 ## How to create hyperlinks
 
