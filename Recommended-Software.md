@@ -59,6 +59,10 @@ There are many people who swear by `rsync`, but I find it obtuse to use, so it's
 
 [Google Calendar](https://calendar.google.com)
 
+# Clock
+
+[Shaidin](https://www.shaidin.com/clock/) (Linux, Windows)
+
 # Comic Book Readers
 
 * [Challenger Comics Viewer](https://play.google.com/store/apps/details?id=org.kill.geek.bdviewer) (Android)
