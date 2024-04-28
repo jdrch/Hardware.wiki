@@ -1437,6 +1437,10 @@ My OpenRC advice is to interact with it only:
 
 [The sudden death and eternal life of Solaris](http://dtrace.org/blogs/bmc/2017/09/04/the-sudden-death-and-eternal-life-of-solaris/)
 
+# Passkeys
+
+[Passkeys: A Shattered Dream](https://fy.blackhats.net.au/blog/2024-04-26-passkeys-a-shattered-dream/)
+
 # PC Shipments
 
 ## 2021
