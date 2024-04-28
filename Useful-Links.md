@@ -1948,6 +1948,10 @@ curl -L https://download.teamviewer.com/download/linux/signature/TeamViewer2017.
 
 [USB 4.0 vs Thunderbolt 4.0: Differences and Similarities](https://satechi.net/blogs/usb-4-0-vs-thunderbolt-4-0-differences-and-similarities)
 
+# TikTok
+
+[TikTok owner has strong First Amendment case against US ban, professors say](https://arstechnica.com/tech-policy/2024/04/tiktok-owner-has-strong-first-amendment-case-against-us-ban-professors-say/)
+
 # Time Travel
 
 [Young physicist ‘squares the numbers’ on time travel](https://www.uq.edu.au/news/article/2020/09/young-physicist-squares-numbers%E2%80%99-time-travel) - An explanation of how to time travel without creating paradoxes
