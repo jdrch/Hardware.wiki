@@ -1,5 +1,9 @@
 # WARNING: The links on this page are not necessarily exhaustive with respect to each heading/topic
 
+# Academic Publishing
+
+[The state of academic publishing in 3 graphs, 6 trends, and 4 thoughts](https://dynamicecology.wordpress.com/2024/04/29/the-state-of-academic-publishing-in-3-graphs-5-trends-and-4-thoughts/)
+
 # ACPI
 
 [Advanced Configuration and Power Interface (ACPI) Specification](https://uefi.org/specs/ACPI/6.4/index.html)
