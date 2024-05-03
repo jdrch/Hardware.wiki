@@ -2116,6 +2116,18 @@ All other things that do not fit into the above 3 categories
 * Type `:syntax on`
 * Press `Enter`
 
+# Visual Studio Code
+
+## With GitHub
+
+* [How to fix errors about needing to set a username and email address](https://stackoverflow.com/a/72017797)
+
+### [Getting started](https://code.visualstudio.com/docs/sourcecontrol/github)
+
+1. Install Visual Studio Code
+2. Install Git. Select all the default options if you're on a personal computer. If you're on an enterprise domain machine, select the Windows certificate option
+3. When committing code, ensure your commit has a message. Otherwise the commit will fail
+
 # VLC
 
 [Builds](http://download.videolan.org/pub/videolan/vlc/)
