@@ -127,6 +127,10 @@ There are many people who swear by `rsync`, but I find it obtuse to use, so it's
 * [FileZilla](https://filezilla-project.org/) (FreeBSD, Linux, macOS, Windows)
 * [MobaXterm](https://mobaxterm.mobatek.net/) (Windows)
 
+# IDE
+
+[Visual Studio Code](https://code.visualstudio.com/) (Linux, macOS, Windows)
+
 # Image Organizers
 
 * [digiKam](https://www.digikam.org/) (FreeBSD, Linux, OpenBSD, Windows)
@@ -415,6 +419,13 @@ When Windows' built-in uninstallation mechanisms don't work use:
 # Videoconferencing
 
 [Zoom](https://zoom.us) (Android, iOS, macOS, Windows)
+
+# Visual Studio Code Extensions
+
+* [Git Graph](https://github.com/mhutchie/vscode-git-graph)
+* [GitHub Pull Requests](https://github.com/Microsoft/vscode-pull-request-github)
+* [GitLens](https://github.com/gitkraken/vscode-gitlens)
+* [Martin's OLED Black Theme](https://github.com/martinkozle/martin-oled-black-theme)
 
 # Volume Spanners
 
