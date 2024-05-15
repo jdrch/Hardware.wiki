@@ -384,6 +384,9 @@ Don't use anything other than Mechanical unless you absolutely have to. Everythi
 
 * [QuickEdit Text Editor Pro](https://play.google.com/store/apps/details?id=com.rhmsoft.edit.pro&hl=en_US) (Android)
 * [Sublime Text](https://www.sublimetext.com/) (FreeBSD, Linux, Windows)
+  * Packages
+    * [NFO](https://packagecontrol.io/packages/NFO)
+    * [OLED Color Scheme](https://packagecontrol.io/packages/OLED%20Color%20Scheme)
 
 # Time Zones
 
