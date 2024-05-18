@@ -582,6 +582,10 @@ Pretty much anything that requires `sudo` needs to be put here:
 
 [Electricity Data Explorer](https://ember-climate.org/data/data-tools/data-explorer/)
 
+# Enforcement
+
+[Optimum enforcement level](https://carlsonschool.umn.edu/sites/carlsonschool.umn.edu/files/2018-10/71552_0.pdf)
+
 # Ethernet
 
 ## How to connect pre-wired Ethernet ports
