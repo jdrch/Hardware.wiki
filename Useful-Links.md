@@ -237,6 +237,8 @@ $ balooctl disable
 
 # BlueSky
 
+[Label Scanner](https://blue.mackuba.eu/scanner/)
+
 ## How to create a feed
 
 * [The Moderately Skilled Person’s Guide to Making a Bluesky Feed](https://www.paulmusgrave.info/the-moderately-skilled-persons-guide-to-making-a-bluesky-feed/) - This works for any list with a `did`, not just the Mute lists in the instructions.
