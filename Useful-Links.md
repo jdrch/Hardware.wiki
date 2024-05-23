@@ -1024,6 +1024,7 @@ Recreate initramfs: `update-initramfs -u -k all`
 * [How To Add/Remove A Software Repository In Linux?](https://www.explorelinux.com/how-to-add-remove-a-software-repository-in-linux)
 * [How to Remove (Delete) Directory in Linux](https://linuxize.com/post/remove-directory-linux/)
 * [Linux Boot Process: What You Should Know](https://www.maketecheasier.com/linux-boot-process/)
+* [Linux maintainers were infected for 2 years by SSH-dwelling backdoor with huge reach](https://infosec.exchange/@dangoodin/112457656827628362)
 * Mark all `username`'s mail as read (delete):
   * In mail, enter `delete *`, then enter `quit`
 * [The Linux Kernel, CDDL and Related Issues](https://www.softwarefreedom.org/resources/2016/linux-kernel-cddl.html)
