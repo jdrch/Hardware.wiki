@@ -2285,6 +2285,7 @@ For the Ethernet, MoCA, and Powerline solutions: depending on your situation you
 # `winget`
 
 * [How to uninstall app with winget command on Windows 11, 10](https://pureinfotech.com/uninstall-app-winget-windows-10/)
+* [WinGet Configuration](https://learn.microsoft.com/en-us/windows/package-manager/configuration/)
 
 ## `apt` equivalents
 
