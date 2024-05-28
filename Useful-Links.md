@@ -2273,6 +2273,10 @@ For the Ethernet, MoCA, and Powerline solutions: depending on your situation you
 
 [How to install Windows 11 on almost any unsupported PC](https://www.xda-developers.com/install-windows-11-unsupported-pc/)
 
+## Recall
+
+[Microsoft Is Giving Windows a Memory and It Might Change Everything](https://www.inverse.com/tech/microsoft-recall-ai-feature-computer-remember-everything)
+
 ## Supported CPUS
 
 * [AMD](https://docs.microsoft.com/en-us/windows-hardware/design/minimum/supported/windows-11-supported-amd-processors)
