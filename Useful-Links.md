@@ -1,4 +1,8 @@
-# WARNING: The links on this page are not necessarily exhaustive with respect to each heading/topic
+# WARNINGS
+
+## The links on this page are not necessarily exhaustive with respect to each heading/topic
+
+## The links on this page are not necessarily representative of my views or those of any organization/group of which I am a member
 
 # Academic Publishing
 
