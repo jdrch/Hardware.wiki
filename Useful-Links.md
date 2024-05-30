@@ -576,6 +576,10 @@ Pretty much anything that requires `sudo` needs to be put here:
 
 [How to search and download unpopular and old files on the internet](https://medium.com/@ValdikSS/how-to-search-and-download-unpopular-and-old-files-on-the-internet-e5947ef507ba)
 
+# Economy
+
+[Is the economic news becoming more negative, and does it matter for consumers?](https://www.brookings.edu/articles/is-the-economic-news-becoming-more-negative-and-does-it-matter-for-consumers/)
+
 # Electrical Engineering
 
 [A Plug-and-Play Microgrid for Rooftop Solar](https://spectrum.ieee.org/green-tech/solar/a-plugandplay-microgrid-for-rooftop-solar) - An excellent description of the power quality/power factor issues inherent in renewable energy sources, and how to overcome them
