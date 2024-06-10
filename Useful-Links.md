@@ -1744,7 +1744,8 @@ Often, the best fix for a malfunctioning task is to completely delete it, then r
 
 ## Hard
 
-[Atomic Rockets](http://projectrho.com/public_html/rocket/)
+* [Atomic Rockets](http://projectrho.com/public_html/rocket/)
+* [Interstellar Research Centre](https://interstellarresearchcentre.org/)
 
 # Sexual assault
 
