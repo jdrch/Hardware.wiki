@@ -1009,7 +1009,8 @@ Recreate initramfs: `update-initramfs -u -k all`
 
 # Layoffs
 
-[Mourning after Job Loss is Similar to Death of Relative](https://www.washingtonpost.com/archive/lifestyle/wellness/1991/04/09/mourning-after-job-loss-is-similar-to-death-of-relative/c7150f92-68c5-49b4-90cd-1d36f2106c8c/)
+* [Mourning after Job Loss is Similar to Death of Relative](https://www.washingtonpost.com/archive/lifestyle/wellness/1991/04/09/mourning-after-job-loss-is-similar-to-death-of-relative/c7150f92-68c5-49b4-90cd-1d36f2106c8c/)
+* [Why not cut pay?](https://www.sciencedirect.com/science/article/pii/S0014292198000026)
 
 # Lenovo
 
