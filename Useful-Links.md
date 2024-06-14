@@ -804,6 +804,10 @@ This is the easiest method, but it is conservative and therefore may unrealistic
 
 [Home Lab Beginners guide – Hardware](https://haydenjames.io/home-lab-beginners-guide-hardware/)
 
+# Hybrid work
+
+[Hybrid working from home improves retention without damaging performance](https://www.nature.com/articles/s41586-024-07500-2)
+
 # IEEE
 
 [Region 4 Google Map](https://ewh.ieee.org/reg/4/map.php)
