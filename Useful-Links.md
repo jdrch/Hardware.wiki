@@ -26,6 +26,16 @@
 
 # Android
 
+## ADB
+
+[How to install ADB on Windows, macOS, and Linux](https://www.xda-developers.com/install-adb-windows-macos-linux/) - Note that the `./` may not be necessary on PowerShell 7+
+
+### Common commands
+
+* To enable 
+  * [Quick Settings](https://play.google.com/store/apps/details?id=it.simonesestito.ntiles): `adb shell pm grant it.simonesestito.ntiles android.permission.WRITE_SECURE_SETTINGS`
+  * [Private DNS Quick Tile](https://f-droid.org/en/packages/com.jpwolfso.privdnsqt/): `adb shell pm grant com.jpwolfso.privdnsqt android.permission.WRITE_SECURE_SETTINGS`
+
 ## Developer Options
 
 ### Minimum Width
@@ -36,7 +46,7 @@
 
 `dp = 160px/dpi`
 
-* Use [DisplayInfo](https://play.google.com/store/apps/details?id=it.gerdavax.displayinfo) to find `dpi`
+* [Calculate](https://www.calculatorsoup.com/calculators/technology/ppi-calculator.php) `dpi` (same as ppi)
 * `px` is display horizontal resolution
 
 ## Kernel
