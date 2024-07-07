@@ -154,7 +154,7 @@ Where `X.Y` is the LineageOS version you’re using, e.g. 16.0. You should see a
 
 #### Time Machine
 
-[Network Time Machine Backups: Moving on from the Time Capsule](https://tidbits.com/2022/01/14/network-time-machine-backups-moving-on-from-the-time-capsule/)
+[Setup guide](https://www.reddit.com/r/homelab/comments/1bft579/comment/lc4249y/)
 
 # `apt`
 
