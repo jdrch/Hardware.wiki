@@ -1611,6 +1611,7 @@ Unlike Unix-like OSes, which enclose an entire path containing spaces in quotes,
 * [How American Racism Influenced Hitler](https://www.newyorker.com/magazine/2018/04/30/how-american-racism-influenced-hitler?utm_source=pocket_mylist)
 * [Nothing Protects Black Women From Dying in Pregnancy and Childbirth](https://www.propublica.org/article/nothing-protects-black-women-from-dying-in-pregnancy-and-childbirth?utm_source=pocket_mylist)
 * [Racism And Meritocracy](https://techcrunch.com/2011/11/19/racism-and-meritocracy/)
+* [Smartphone portrait photography and skin-tone rendering study: Results and trends](https://www.dxomark.com/smartphone-portraits-skin-tone-rendering/)
 
 # RAID
 
