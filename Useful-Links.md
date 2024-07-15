@@ -1724,7 +1724,7 @@ If you get the `already mounted or mount point busy.` error:
 
 ## Keyboard Shortcuts
 
-Press `Meta` + `\` on a connected physical keyboard to bring up a comprehensive list
+Press `Meta` + `/` on a connected physical keyboard to bring up a comprehensive list
 
 # Scheduled Tasks
 
