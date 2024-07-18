@@ -2072,6 +2072,12 @@ All other things that do not fit into the above 3 categories
 * [Customizing your shell prompt](http://www.nparikh.org/unix/prompt.php)
 * [Special shell variables](https://nature.berkeley.edu/~casterln/tcsh/Special_shell_variables.html)
 
+# TV
+
+## Ratings
+
+[The Gauge](https://www.nielsen.com/data-center/the-gauge/)
+
 # Ubiquiti
 
 ## UniFi
