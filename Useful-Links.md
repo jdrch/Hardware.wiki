@@ -2330,7 +2330,7 @@ For the Ethernet, MoCA, and Powerline solutions: depending on your situation you
 
 ## `apt` equivalents
 
-* `# apt update` = `> winget source update --name winget` or `winget source update winget` (Requires starting SSH session with admin privileges. Follow [Step 1](https://docs.oracle.com/en//database/oracle/oracle-database/21/cwwin/verifying-user-privileges-to-update-remote-nodes.html#GUID-01436EC2-8470-40C2-AABB-5FA99C71EF0E) to set that up)
+* `# apt update` = `> winget update`. `> winget source update --name winget` or `winget source update winget` (Requires starting SSH session with admin privileges. Follow [Step 1](https://docs.oracle.com/en//database/oracle/oracle-database/21/cwwin/verifying-user-privileges-to-update-remote-nodes.html#GUID-01436EC2-8470-40C2-AABB-5FA99C71EF0E) to set that up)
 * `# apt install packagename` = `> winget install -e -id packagename`
 * `# apt remove packagename` = `> winget remove -e -id packagename`
 
