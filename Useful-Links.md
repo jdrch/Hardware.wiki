@@ -436,6 +436,10 @@ Should be performed monthly. Put the following in the [root crontab](https://git
 
 [Where should I place a carbon monoxide detector?](https://www.epa.gov/indoor-air-quality-iaq/where-should-i-place-carbon-monoxide-detector)
 
+# Cellebrite
+
+[Supported phones](https://grapheneos.social/@GrapheneOS/112826067364945164)
+
 # Certificates
 
 [Everything you should know about certificates and PKI but are too afraid to ask](https://smallstep.com/blog/everything-pki/)
@@ -451,6 +455,10 @@ Should be performed monthly. Put the following in the [root crontab](https://git
 # `clamav`
 
 [How to configure](https://github.com/jdrch/Hardware/issues/105#issuecomment-833608566)
+
+# Climate Change
+
+[ The climate is changing so fast that we haven’t seen how bad extreme weather could get](https://theconversation.com/the-climate-is-changing-so-fast-that-we-havent-seen-how-bad-extreme-weather-could-get-235726)
 
 # CLIs vs. GUIs
 
