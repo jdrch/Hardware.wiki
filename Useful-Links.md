@@ -1721,6 +1721,10 @@ If you get the `already mounted or mount point busy.` error:
 
 [How to fix the `rsync: set_acl: sys_acl_set_file(var/log/journal, ACL_TYPE_ACCESS): Operation not supported (95)` error](https://github.com/bit-team/backintime/issues/1096#issuecomment-647148330)
 
+# RTO
+
+* [Return-to-office mandates hurt employee retention, productivity, survey says](https://arstechnica.com/tech-policy/2024/08/remote-workers-are-27-percent-more-likely-to-look-forward-to-work/)
+
 # S.M.A.R.T.
 
 [ATA S.M.A.R.T. attributes](https://en.wikipedia.org/wiki/S.M.A.R.T.#ATA_S.M.A.R.T._attributes)
