@@ -2321,7 +2321,10 @@ For the Ethernet, MoCA, and Powerline solutions: depending on your situation you
 
 # Windows 11
 
-[How to install Windows 11 on almost any unsupported PC](https://www.xda-developers.com/install-windows-11-unsupported-pc/)
+## How to install Windows 11 on unsupported hardware
+
+1. Do [this](https://www.zdnet.com/article/yes-you-can-upgrade-your-old-pc-to-windows-11-even-if-microsoft-says-its-incompatible/)
+2. Follow the instructions under the 1st heading [here](https://www.neowin.net/guides/how-to-install-windows-11-version-23h2-on-unsupported-hardware/)
 
 ## Recall
 
