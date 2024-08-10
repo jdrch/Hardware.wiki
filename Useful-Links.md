@@ -2321,6 +2321,8 @@ For the Ethernet, MoCA, and Powerline solutions: depending on your situation you
 
 # Windows 11
 
+[Windows Insider Preview Downloads](https://www.microsoft.com/en-us/software-download/windowsinsiderpreviewiso)
+
 ## How to install Windows 11 on unsupported hardware
 
 1. Do [this](https://www.zdnet.com/article/yes-you-can-upgrade-your-old-pc-to-windows-11-even-if-microsoft-says-its-incompatible/)
