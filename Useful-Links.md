@@ -2087,6 +2087,8 @@ All other things that do not fit into the above 3 categories
 
 # TV
 
+[TV Projector Shootout Evaluation - Value Electronics](https://valueelectronics.com/tv-projector-shootout-evaluation/)
+
 ## Ratings
 
 [The Gauge](https://www.nielsen.com/data-center/the-gauge/)
