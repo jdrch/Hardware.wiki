@@ -689,6 +689,7 @@ Do [this](https://discussion.fedoraproject.org/t/prevent-suspend-when-lid-close-
 # Firefox
 
 * [Firefox uses more RAM on FreeBSD than Linux because mozjemalloc (a heavily modified version of jemalloc) hasn't been ported to FreeBSD](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=244879#c1)
+* [How to disable efficiency mode](https://www.reddit.com/r/firefox/comments/107fj69/comment/j3mc43t/)
 * [How To Install The Latest Firefox (Non-ESR) On Debian 10 Buster (Stable) Or Bullseye (Testing)](https://www.linuxuprising.com/2019/12/how-to-install-latest-firefox-non-esr.html?m=1)
 * [Lastest Nightly builds](http://ftp.mozilla.org/pub/mozilla.org/firefox/nightly/latest-mozilla-central/)
 
