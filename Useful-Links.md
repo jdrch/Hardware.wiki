@@ -1612,6 +1612,11 @@ Unlike Unix-like OSes, which enclose an entire path containing spaces in quotes,
 
 [Lonely people see the world differently, according to their brains](https://arstechnica.com/science/2023/07/lonely-people-see-the-world-differently-according-to-their-brains/)
 
+# qBittorrent
+
+[Difference between QT6 and LT20 QT6?](https://www.reddit.com/r/qBittorrent/comments/z8ib68/comment/kb53v1q/) - Use the `lt20 qt6` build
+
+
 # [r/DataHoarder](https://www.reddit.com/r/DataHoarder/)
 
 [Wiki](https://old.reddit.com/r/DataHoarder/wiki/index)
