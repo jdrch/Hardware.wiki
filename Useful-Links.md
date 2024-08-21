@@ -535,6 +535,10 @@ Pretty much anything that requires `sudo` needs to be put here:
 
 [Deep Learning and Traditional Machine Learning: Choosing the Right Approach](https://www.mathworks.com/campaigns/offers/next/machine-learning-vs-deep-learning.html)
 
+# Defense
+
+[Top 100 defense companies](https://people.defensenews.com/top-100/)
+
 # Dell
 
 ## BIOS updates using a USB stick
