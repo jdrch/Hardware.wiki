@@ -1348,8 +1348,8 @@ PS C:\Windows\System32> Get-StoragePool -IsPrimordial $true | Get-PhysicalDisk |
 
 Number FriendlyName         SerialNumber MediaType CanPool OperationalStatus HealthStatus Usage           Size
 ------ ------------         ------------ --------- ------- ----------------- ------------ -----           ----
-2      ST12000NM0007-2A1101 ZJV3C7W4     HDD       True    OK                Healthy      Auto-Select 10.91 TB
-1      WDC  WUH722222ALE6L4 2GG4G8GD     HDD       True    OK                Healthy      Auto-Select 20.01 TB
+2      ST12000NM0007-2A1101 12345678     HDD       True    OK                Healthy      Auto-Select 10.91 TB
+1      WDC  WUH722222ALE6L4 87654321     HDD       True    OK                Healthy      Auto-Select 20.01 TB
 ```
 
 ## Word
