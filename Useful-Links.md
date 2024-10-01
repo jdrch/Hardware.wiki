@@ -1341,6 +1341,17 @@ FriendlyName OperationalStatus HealthStatus IsPrimordial IsReadOnly     Size All
 Primordial   OK                Healthy      True         False      54.57 TB           0 B 
 ```
 
+3. The affected disks should now show up as available for pooling:
+
+```
+PS C:\Windows\System32> Get-StoragePool -IsPrimordial $true | Get-PhysicalDisk | Where-Object CanPool -eq $True
+
+Number FriendlyName         SerialNumber MediaType CanPool OperationalStatus HealthStatus Usage           Size
+------ ------------         ------------ --------- ------- ----------------- ------------ -----           ----
+2      ST12000NM0007-2A1101 ZJV3C7W4     HDD       True    OK                Healthy      Auto-Select 10.91 TB
+1      WDC  WUH722222ALE6L4 2GG4G8GD     HDD       True    OK                Healthy      Auto-Select 20.01 TB
+```
+
 ## Word
 
 [How to Backup and Restore Unsaved Word Documents – Windows 10 Tips](https://wccftech.com/how-to/how-to-backup-and-recover-lost-files-in-office-on-windows-10/)
