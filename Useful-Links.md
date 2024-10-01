@@ -1303,6 +1303,42 @@ The information available on this is sparse and a bit confusing, but basically i
 
 See [Option 2](https://www.tenforums.com/tutorials/83868-upgrade-storage-pool-storage-spaces-windows-10-a.html). I'd recommend you run this command after every semi annual Windows release, as ReFS/Storage Pool updates are delivered with Windows releases.
 
+#### What to do if `Reset-PhysicalDisk` fails
+
+1. Run `Get-StoragePool`, e.g.
+
+```
+PS C:\Windows\System32> Get-StoragePool
+
+FriendlyName OperationalStatus HealthStatus IsPrimordial IsReadOnly     Size AllocatedSize
+------------ ----------------- ------------ ------------ ----------     ---- -------------
+Storage pool OK                Healthy      False        False      30.92 TB        512 MB
+Primordial   OK                Healthy      True         False      54.57 TB      30.92 TB
+```
+
+2. Remove problematic storage pool(s), e.g.
+
+```
+PS C:\Windows\System32> Remove-StoragePool -FriendlyName "Storage pool"
+
+Confirm
+Are you sure you want to perform this action?
+This will remove the StoragePool "Storage pool".
+[Y] Yes  [A] Yes to All  [N] No  [L] No to All  [S] Suspend  [?] Help (default is "Y"): y
+```
+
+Note that the `Primordial` storage pool cannot be removed.
+
+`Get-StoragePool` should now display the `Primordial` pool only:
+
+```
+PS C:\Windows\System32> Get-StoragePool
+
+FriendlyName OperationalStatus HealthStatus IsPrimordial IsReadOnly     Size AllocatedSize
+------------ ----------------- ------------ ------------ ----------     ---- -------------
+Primordial   OK                Healthy      True         False      54.57 TB           0 B 
+```
+
 ## Word
 
 [How to Backup and Restore Unsaved Word Documents – Windows 10 Tips](https://wccftech.com/how-to/how-to-backup-and-recover-lost-files-in-office-on-windows-10/)
