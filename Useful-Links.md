@@ -1252,6 +1252,8 @@ Number FriendlyName         SerialNumber MediaType CanPool OperationalStatus Hea
 1      ST12000DM0007-2GR116 87654321     HDD       True    OK                Healthy      Auto-Select 10.91 TB
 ```
 
+If the above command produces no output, `Reset-PhysicalDisk` likely failed. Fix that by [doing this](https://github.com/jdrch/Hardware/wiki/Useful-Links#what-to-do-if-reset-physicaldisk-fails).
+
 9. Run [`Get-StorageSubsystem`](https://docs.microsoft.com/en-us/powershell/module/storage/get-storagesubsystem?view=win10-ps), e.g.
 
 ```
