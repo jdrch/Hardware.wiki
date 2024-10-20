@@ -245,18 +245,20 @@ $ balooctl disable
 
 [Validate BP](https://www.validatebp.org)
 
-# BlueSky
+# Bluesky
 
-[Label Scanner](https://blue.mackuba.eu/scanner/)
+* [Introducing Bluesky Starter Packs](https://bsky.social/about/blog/06-26-2024-starter-packs)
+* [Label Scanner](https://blue.mackuba.eu/scanner/)
 
 ## How to create a feed
 
-* [The Moderately Skilled Person’s Guide to Making a Bluesky Feed](https://www.paulmusgrave.info/the-moderately-skilled-persons-guide-to-making-a-bluesky-feed/) - This works for any list with a `did`, not just the Mute lists in the instructions.
-* [Bluesky Crash Course: Labelers](https://from-over-the-horizon.ghost.io/bluesky-crash-course-labelers/)
+* [The Moderately Skilled Person’s Guide to Making a Bluesky Feed](https://www.paulmusgrave.info/the-moderately-skilled-persons-guide-to-making-a-bluesky-feed/) - This works for any list with a `did`, not just the Mute lists in the instructions
 
 ## How to create hyperlinks
 
 [Use Markdown syntax in the deck.blue app](https://www.youtube.com/watch?v=K2JPpSAyBqw).
+
+## [How to add your pronouns to your profile](https://bsky.app/profile/violetblue.bsky.social/post/3l6swot2zbr2w)
 
 # Broadband
 
