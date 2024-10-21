@@ -248,6 +248,7 @@ $ balooctl disable
 # Bluesky
 
 * [Bridgy Fed](https://fed.brid.gy/) - This allows you to fully interact with the Fediverse from Bluesky
+* [Firesky](https://firesky.tv/) - A real-time firehose of all BSky skeets
 * [Introducing Bluesky Starter Packs](https://bsky.social/about/blog/06-26-2024-starter-packs)
 * [Label Scanner](https://blue.mackuba.eu/scanner/)
 
