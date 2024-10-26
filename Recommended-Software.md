@@ -49,6 +49,15 @@ There are many people who swear by `rsync`, but I find it obtuse to use, so it's
 
 [qBittorrent](https://www.qbittorrent.org) (BSD, Haiku, Linux, macOS, OS/2, Windows)
 
+# Bluesky
+
+* Bluesky 
+  * [Android](https://play.google.com/store/apps/details?id=xyz.blueskyweb.app&hl=en_US)
+  * [iOS](https://apps.apple.com/us/app/bluesky-social/id6444370199)
+* [Openvibe](https://openvibe.social/) (Android, iOS)
+* [Skeets](https://www.skeetsapp.com/) (iOS, iPad OS)
+* [TOKIMEKI](https://tokimeki.blue/login) (Android, Web)
+
 # Calculators
 
 * [All-In-One Calculator](https://play.google.com/store/apps/details?id=all.in.one.calculator&hl=en_US) (Android)
@@ -92,8 +101,10 @@ There are many people who swear by `rsync`, but I find it obtuse to use, so it's
 
 # Download Managers
 
+* [Download Navi](https://github.com/TachibanaGeneralLaboratories/download-navi) (Android)
 * [JDownloader](http://installer.jdownloader.org/ic/JD2SilentSetup_x64.exe) (Windows)
 * [Persepolis](https://persepolisdm.github.io/) (Linux, Windows)
+* [YTDLnis](https://github.com/deniscerri/ytdlnis) (Android)
 
 # Duplicate File Finder
 
@@ -181,6 +192,11 @@ There are many people who swear by `rsync`, but I find it obtuse to use, so it's
 # Network Discovery
 
 [RunZero Community Edition](https://www.runzero.com/) (Linux, Windows)
+
+# Nostr
+
+* [Amethyst](https://github.com/vitorpamplona/amethyst) (Android)
+* [Openvibe](https://openvibe.social/) (Android, iOS)
 
 # Notekeepers
 
