@@ -1595,6 +1595,16 @@ Run:
 
 [Get podcasts RSS feed URLs](https://getrssfeed.com/)
 
+# Politics
+
+## US
+
+### Elections
+
+#### 2024 General
+
+[How voting demographics changed between 2020 and 2024 presidential elections](https://www.nbclosangeles.com/decision-2024/2024-voter-turnout-election-demographics-trump-harris/3554587/)
+
 # POSIX
 
 [Open System Software for Critical Applications](https://www.aerodefensetech.com/component/content/article/adt/features/articles/39304) (why POSIX is still relevant) 
