@@ -247,7 +247,9 @@ $ balooctl disable
 
 # Bluesky
 
+* [Bluesky Directory](https://blueskydirectory.com/starter-packs/all) - A place to search for and find starter packs
 * [Bluesky Video Downloader](https://blueskyvideodownloader.org/)
+- [Bluesky status](https://status.bsky.app/) - Bluesky down for you? Check here
 * [Bridgy Fed](https://fed.brid.gy/) - This allows you to fully interact with the Fediverse from Bluesky
 * [Clearsky](https://clearsky.app/) - See total active and accounts, top blockers and blockees, who blocked you, who you blocked, which lists you're on, and your account history
 * [Firesky](https://firesky.tv/) - A real-time firehose of all BSky skeets
