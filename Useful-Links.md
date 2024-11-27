@@ -255,6 +255,7 @@ $ balooctl disable
 * [Firesky](https://firesky.tv/) - A real-time firehose of all BSky skeets
 * [Introducing Bluesky Starter Packs](https://bsky.social/about/blog/06-26-2024-starter-packs)
 * [Label Scanner](https://blue.mackuba.eu/scanner/)
+* [SkyKit](https://skykit.dev) - BSky account stats/analytics
 
 ## How to create a feed
 
