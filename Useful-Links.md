@@ -2154,6 +2154,10 @@ All other things that do not fit into the above 3 categories
 
 [TPM 1.2, 2.0 and fTPM (firmware-based TPM) Information](http://aps2.toshiba-tro.de/kb0/TSB8B03XO0000R01.htm)
 
+# TrueNAS
+
+* [How to fix](https://www.truenas.com/community/threads/unable-to-connect-to-url-https-update-master-ixsystems-com-truenas-trains-txt-automatic-update-check-failed-please-check-system-network-settings.108513/post-767470) the `Unable to connect to url https://update-master.ixsystems.com/TrueNAS/trains.txt: Automatic update check failed. Please check system network settings.` error
+
 # tsch
 
 * [Add a splash of color to your command line environment](https://blogs.aalto.fi/marijn/2016/07/05/add-a-splash-of-color-to-your-command-line-environment/)
