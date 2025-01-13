@@ -763,6 +763,10 @@ Do [this](https://discussion.fedoraproject.org/t/prevent-suspend-when-lid-close-
 
 [How to set the passphrase timer](https://dev.gnupg.org/T4449#160339)
 
+# Harassment
+
+[Fired Denver prosecutor to be disbarred after framing colleague for sexual harassment](https://www.denverpost.com/2025/01/03/denver-district-atorney-disbarred-false-sexual-harassment-yujin-choi/)
+
 # HDDs
 
 ## 4Kn vs. 512e
