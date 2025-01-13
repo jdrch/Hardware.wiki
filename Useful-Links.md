@@ -12,6 +12,10 @@
 
 [Advanced Configuration and Power Interface (ACPI) Specification](https://uefi.org/specs/ACPI/6.4/index.html)
 
+# Adobe Acrobat Reader
+
+If Adobe Acrobat Reader isn't printing in color, do [this](https://community.adobe.com/t5/acrobat-reader-discussions/i-can-t-print-my-pdf-file-in-color-only-black-white/m-p/14361146#M105537).
+
 # Advertising
 
 [Ban Targeted Advertising? An Empirical Investigation of the Consequences for App Development](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.4726)
