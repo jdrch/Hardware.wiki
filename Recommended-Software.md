@@ -368,6 +368,10 @@ OpenIndiana Hipster GUI
 [TeamViewer](https://www.teamviewer.com/en-us/) 
 * **WARNING:** TeamViewer is a major security attack target whose default settings are inadequate for that fact. Enable TOTP 2FA for your account and unique, strong, per device remote access passwords 
 
+# SFV Checker
+
+[SFV Checker](https://www.traction-software.co.uk/sfvchecker/) (Windows)
+
 # Simulation Environments
 
 [ANSYS Workbench](https://www.ansys.com) (Linux, Windows)
