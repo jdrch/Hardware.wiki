@@ -102,7 +102,7 @@ There are many people who swear by `rsync`, but I find it obtuse to use, so it's
 # Download Managers
 
 * [Download Navi](https://github.com/TachibanaGeneralLaboratories/download-navi) (Android)
-* [JDownloader](http://installer.jdownloader.org/ic/JD2SilentSetup_x64.exe) (Windows)
+* [JDownloader](https://jdownloader.org/jdownloader2) (Linux, macOS, Windows)
 * [Persepolis](https://persepolisdm.github.io/) (Linux, Windows)
 * [YTDLnis](https://github.com/deniscerri/ytdlnis) (Android)
 
