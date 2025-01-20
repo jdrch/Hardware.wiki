@@ -1065,6 +1065,18 @@ Recreate initramfs: `update-initramfs -u -k all`
 
 [How to find a product style code](https://help.levi.com/hc/en-us/articles/360043530512-Levi-s-Products-What-is-a-PC9-)
 
+# Lightbulbs
+
+## Normal
+
+### Base
+
+E26
+
+### Form Factor
+
+A19
+
 # Linux
 
 * [Basic Linux Commands](https://linuxize.com/post/basic-linux-commands/)
