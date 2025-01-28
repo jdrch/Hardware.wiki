@@ -1563,13 +1563,9 @@ My OpenRC advice is to interact with it only:
 
 [Passkeys: A Shattered Dream](https://fy.blackhats.net.au/blog/2024-04-26-passkeys-a-shattered-dream/)
 
-# PC Shipments
+# PCI-Express
 
-## 2021
-
-### Q1
-
-[PC Shipments Show Continued Strength in Q1 2021 Despite Component Shortages and Logistics Issues, According to IDC](https://www.idc.com/getdoc.jsp?containerId=prUS47601721)
+[NVIDIA GeForce RTX 5090 PCI-Express Scaling](https://www.techpowerup.com/review/nvidia-geforce-rtx-5090-pci-express-scaling/single-page.html)
 
 # pfSense
 
