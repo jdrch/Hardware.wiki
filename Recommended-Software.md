@@ -15,7 +15,7 @@
 
 [7-zip](https://www.7-zip.org/) (Windows)
 
-# Audiobook Player
+# Audiobook Players
 
 [Voice](https://github.com/PaulWoitaschek/Voice) (Android)
 
