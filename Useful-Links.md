@@ -424,6 +424,7 @@ Should be performed monthly. Put the following in the [root crontab](https://git
 
 # Cars 
 
+* [The Dangerous Allure of Top-Spec Performance Models](https://www.roadandtrack.com/car-culture/a64076166/dangerous-allure-of-top-spec-performance-models/)
 * [The Longest-Lasting Cars, Trucks & SUVs To Reach 250,000 Miles & Beyond](https://www.iseecars.com/longest-lasting-cars-study)
 * [Making the case for in-wheel motors](https://www.sae.org/news/2021/07/making-the-case-for-in-wheel-motors)
 * [The most and least affordable cars to run](https://www.self.inc/info/expensive-cars-to-run/)
