@@ -444,9 +444,9 @@ Should be performed monthly. Put the following in the [root crontab](https://git
 * [CarSalesBase](https://carsalesbase.com/)
 * [GoodCarBadCar](https://www.goodcarbadcar.net/)
 
-## Prices
+## Ratings
 
-[Average New-Vehicle Prices Continue to Surpass $40,000, Up More Than 5% in January 2021, According to Kelley Blue Book](https://mediaroom.kbb.com/2021-02-15-Average-New-Vehicle-Prices-Continue-to-Surpass-40-000-Up-More-Than-5-in-January-2021-According-to-Kelley-Blue-Book)
+[2023, 2024, 2025 Consumer Reports Best Car Brands](https://reprints.theygsgroup.com/cr/reprints/BMW_BestBrandArticle.pdf)
 
 # Carbon Monoxide Detectors
 
