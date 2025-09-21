@@ -227,6 +227,12 @@ $ balooctl disable
 * [Writing Scripts on Linux using Bash](https://devconnected.com/writing-scripts-on-linux-using-bash/)
 * [Zsh/Bash startup files loading order (.bashrc, .zshrc etc.)](https://shreevatsa.wordpress.com/2008/03/30/zshbash-startup-files-loading-order-bashrc-zshrc-etc/)
 
+## How to perform an operation on a list of outputs
+
+* For non-sudo: `<command that generates list of outputs>|xargs <desired operation>`
+* For sudo: `sudo <command that generates list of outputs>|xargs sudo <desired operation>`, e.g. `sudo find /etc -name '*.dpkg-*' -o -name '*.ucf-*' -o -name '*.merge-error'|xargs sudo rm -f`
+
+
 # Beams
 
 [Fixed beam calculator](https://calcresource.com/statics-fixed-beam.html)
