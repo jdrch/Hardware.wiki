@@ -2247,6 +2247,11 @@ All other things that do not fit into the above 3 categories
 
 [Calculator](http://unraid.category5.tv/)
 
+# USPS
+
+* [339 Packaging Requirements for Hazardous Materials](https://pe.usps.com/text/pub52/pub52c3_019.htm?q=rigid+hazmat&h=Hazardous%2brigid&t=H&s=R&p=1&c=Pub52)
+* [Appendix D Acronyms](https://pe.usps.com/text/pub52/pub52apxd.htm#ep301856)
+
 # Veeam
 
 * [How to place Veeam Agent for Windows backup chain on Veeam backup repository, so backup job continues chain](https://www.veeam.com/kb2321)
