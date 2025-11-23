@@ -531,7 +531,8 @@ e.g. `cp /sdcard/Sync/Scripts/Shell/MoveFilesToSync.sh ~/.termux/tasker/MoveFile
 
 Pretty much anything that requires `sudo` needs to be put here:
 
-`# -E crontab -e`
+* openSUSE: `# -E crontab -e`
+* Debian: `su` to switch to root account, then `crontab -e`
 
 # CVEs
 
@@ -2027,6 +2028,7 @@ This is the speedtest your ISP is most likely to believe. They're not entirely w
 
 # Sublime Text
 
+* [Column selection](https://www.sublimetext.com/docs/column_selection.html)
 * [How to fix Package Control not showing up after being installed](https://forum.sublimetext.com/t/no-package-control-after-updating-to-sublime-text-4/57679/16)
 * [How to install & enable OLED Color Scheme in Sublime Text](https://dev.to/jdrch/how-to-install-enable-oled-color-scheme-in-sublime-text-2lhe)
 
@@ -2107,10 +2109,6 @@ curl -L https://download.teamviewer.com/download/linux/signature/TeamViewer2017.
 # Thunderbolt
 
 [USB 4.0 vs Thunderbolt 4.0: Differences and Similarities](https://satechi.net/blogs/usb-4-0-vs-thunderbolt-4-0-differences-and-similarities)
-
-# TikTok
-
-[TikTok owner has strong First Amendment case against US ban, professors say](https://arstechnica.com/tech-policy/2024/04/tiktok-owner-has-strong-first-amendment-case-against-us-ban-professors-say/)
 
 # Time Travel
 
