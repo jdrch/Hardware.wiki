@@ -1204,6 +1204,7 @@ Sources:
 # Microsoft Windows 
 
 * [Clean install performance less than in-place update](https://www.neowin.net/reviews/windows-11-24h2-vs-23h2-performance-benchmark-in-2025-clean-install-vs-in-place-upgrade)
+* [How to generate a system power report](https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options#option_systempowerreport)
 * [How to perform a clean boot in Windows](https://support.microsoft.com/en-us/help/929135/how-to-perform-a-clean-bot-in-windows)
 * [Release channels](https://www.reddit.com/r/sysadmin/comments/e8k8jt/the_release_ring_sku_combo_completely_specify_an/fadyfq3/)
 
