@@ -850,6 +850,10 @@ This is the easiest method, but it is conservative and therefore may unrealistic
 
 [VESA DisplayHDR Certified Products](https://displayhdr.org/certified-products/)
 
+# `home.arpa.`
+
+[RFC 8375 Special-Use Domain 'home.arpa.'](https://www.rfc-editor.org/rfc/rfc8375.html)
+
 # Homelab
 
 [Home Lab Beginners guide – Hardware](https://haydenjames.io/home-lab-beginners-guide-hardware/)
