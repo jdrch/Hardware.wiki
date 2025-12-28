@@ -1564,6 +1564,10 @@ My OpenRC advice is to interact with it only:
 
 `$ cat /etc/*release`
 
+## `os-updates`
+
+[How to set up](https://dev.to/jdrch/how-to-configure-unattended-upgrades-on-opensuse-leap-5hb7)
+
 # OpenVPN
 
 [How to connect to the NETGEAR BR500 router using OpenVPN-GUI on Windows](https://dev.to/jdrch/how-to-connect-to-the-netgear-br500-router-using-openvpn-gui-41ld)
