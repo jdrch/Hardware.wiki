@@ -2187,6 +2187,12 @@ All other things that do not fit into the above 3 categories
 # Toyota
 
 [Toyota "Unintended Acceleration" Has Killed 89](https://www.cbsnews.com/news/toyota-unintended-acceleration-has-killed-89/)
+
+# TP-Link
+
+## Omada
+
+[Which ports do Omada SDN Controller and Omada Discovery Utility use? (above Controller 5.0.15)](https://support.omadanetworks.com/us/document/13090/)
   
 # TPM
 
@@ -2218,6 +2224,7 @@ All other things that do not fit into the above 3 categories
 ## UniFi
 
 * [AP comparison](https://www.ui.com/wi-fi#compare)
+* [Required Ports Reference](https://help.ui.com/hc/en-us/articles/218506997-Required-Ports-Reference)
 * [Wi-Fi Speed Tests — 11 UniFi APs Compared](https://evanmccann.net/blog/2021/9/unifi-speed-tests)
 
 ### Controller
