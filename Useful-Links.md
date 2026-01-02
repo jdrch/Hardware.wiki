@@ -621,6 +621,10 @@ Pretty much anything that requires `sudo` needs to be put here:
 
 [How to search and download unpopular and old files on the internet](https://medium.com/@ValdikSS/how-to-search-and-download-unpopular-and-old-files-on-the-internet-e5947ef507ba)
 
+# Duplicati
+
+[How to test your repo connection](https://forum.duplicati.com/t/setting-up-onedrive-personal/588/88)
+
 # Economy
 
 [Is the economic news becoming more negative, and does it matter for consumers?](https://www.brookings.edu/articles/is-the-economic-news-becoming-more-negative-and-does-it-matter-for-consumers/)
