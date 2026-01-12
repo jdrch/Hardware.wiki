@@ -2248,6 +2248,10 @@ All other things that do not fit into the above 3 categories
 * [How to Upgrade SSD](https://github.com/jdrch/Hardware/issues/127#issuecomment-646820009)
 * [Where the trash folder is located](https://askubuntu.com/a/102106/932418)
 
+# `umount`
+
+* If `umount -f` fails, use `umount -l` instead.
+
 # `unattended-upgrades`
 
 [GitHub](https://github.com/mvo5/unattended-upgrades). Run `sudo dpkg-reconfigure unattended-upgrades` to enable it.
