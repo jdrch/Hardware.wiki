@@ -657,7 +657,8 @@ If there is no junction box in step 1, then detach the wall plates from the wall
 
 ## Cables
 
-[Troubleshooting speed differences](https://www.reddit.com/r/HomeNetworking/comments/jxr6i4/10g_15_year_old_cat5e_is_faster_than_cat6/gcylfn9/?utm_source=reddit&utm_medium=web2x&context=3)
+* [Skinny Patch Cords: What Are They and How Do They Perform?](https://www.truecable.com/blogs/cable-academy/skinny-patch-cords-what-are-they-and-how-do-they-perform)
+* [Troubleshooting speed differences](https://www.reddit.com/r/HomeNetworking/comments/jxr6i4/10g_15_year_old_cat5e_is_faster_than_cat6/gcylfn9/?utm_source=reddit&utm_medium=web2x&context=3)
 
 ## Strain relief boots
 
