@@ -1533,25 +1533,6 @@ Combine the below to set up:
 * [Open source licenses: What, which, and why](https://arstechnica.com/gadgets/2020/02/how-to-choose-an-open-source-license)
 * [Open source support difficulty](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1004111#31)
 
-# OpenRC
-
-My OpenRC advice is to interact with it only:
-
-1. For apps included in your distribution base
-2. For apps that explicitly support it
-3. Never otherwise
-
-## Converting between OpenRC and rc.d
-
-* [OpenRC vs rc.d Compare and contrast (PDF warning)](http://www.wonkity.com/~wblock/openrc/OpenRC_rc.d.pdf)
-* [Gentoo OpenRC to systemd Cheatsheet](https://wiki.gentoo.org/wiki/OpenRC_to_systemd_Cheatsheet)
-* [Gentoo Comparison of init systems](https://wiki.gentoo.org/wiki/Comparison_of_init_systems)
-
-## General documentation (written for Gentoo Linux)
-
-* [Gentoo OpenRC Wiki](https://wiki.gentoo.org/wiki/OpenRC)
-* [Gentoo supervise-daemon Tips 'n Tricks](https://wiki.gentoo.org/wiki/OpenRC/supervise-daemon#Tips_.27n_tricks)
-
 # Operating System Market Share
 
 * [NetMarketShare](https://netmarketshare.com/)
@@ -1589,11 +1570,6 @@ My OpenRC advice is to interact with it only:
 # PCI-Express
 
 [NVIDIA GeForce RTX 5090 PCI-Express Scaling](https://www.techpowerup.com/review/nvidia-geforce-rtx-5090-pci-express-scaling/single-page.html)
-
-# pfSense
-
-* [2-4 Gb/s kernel routing performance limitation limit](https://www.reddit.com/r/HomeServer/comments/9yx7ct/lets_get_crazy_hypothetical_10_gbs_firewall/ea4vc2a/)
-* [pfSense Hardware Requirements and Guidance](https://www.pfsense.org/products/#requirements)
 
 # Phones
 
@@ -1646,6 +1622,10 @@ Run:
 #### 2024 General
 
 [How voting demographics changed between 2020 and 2024 presidential elections](https://www.nbclosangeles.com/decision-2024/2024-voter-turnout-election-demographics-trump-harris/3554587/)
+
+# `powercfg`
+
+Windows HTML power report syntax: `powercfg /SYSTEMPOWERREPORT /Output F:\ull\Desired\Report\Path.html` (run in elevated prompt)
 
 # POSIX
 
