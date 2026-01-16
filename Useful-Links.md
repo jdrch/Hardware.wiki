@@ -659,6 +659,10 @@ If there is no junction box in step 1, then detach the wall plates from the wall
 
 [Troubleshooting speed differences](https://www.reddit.com/r/HomeNetworking/comments/jxr6i4/10g_15_year_old_cat5e_is_faster_than_cat6/gcylfn9/?utm_source=reddit&utm_medium=web2x&context=3)
 
+## Strain relief boots
+
+[Give it the Boot! Putting Boots onto Ethernet Cable](https://www.truecable.com/blogs/cable-academy/give-it-the-boot-putting-boots-onto-ethernet-cable)
+
 # Evernote
 
 [Move from Evernote to OneNote](https://discussion.evernote.com/forums/topic/123650-move-from-evernote-to-onenote/) - The official Microsoft guide for this omits a lot of important details. This will fill you in. 
