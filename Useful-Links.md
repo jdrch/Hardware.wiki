@@ -2215,16 +2215,11 @@ All other things that do not fit into the above 3 categories
 * [AP comparison](https://www.ui.com/wi-fi#compare)
 * [Required Ports Reference](https://help.ui.com/hc/en-us/articles/218506997-Required-Ports-Reference)
 * [Wi-Fi Speed Tests — 11 UniFi APs Compared](https://evanmccann.net/blog/2021/9/unifi-speed-tests)
-
-### Controller
-
 * [EOL Definitions](https://community.ui.com/questions/Announcement-EOL-for-some-UniFi-AP-models/65487283-ce9d-49f4-85b9-b6aa54659ef7)
-* [Installing the UniFi Controller on the Raspberry Pi](https://pimylifeup.com/rasberry-pi-unifi/)
-* [Migration between instances](https://dev.to/jdrch/how-to-migrate-unifi-controller-from-a-debian-11-on-a-raspberry-pi-3b-to-debian-12-on-a-4b-2mg4)
 
-### Cloud Key
+### OS Server
 
-[Cloud Keys are easily corrupted by power failures](https://www.reddit.com/r/Ubiquiti/comments/f2wg2f/devices_keep_getting_lost/fhfn31p/)
+[How to fix internet connections showing as `Disconnected`](https://community.ui.com/questions/Network-says-WAN1-is-disconnected-but-its-not/c4a79c2f-8acd-4d53-857c-ef9a6082a90e#answer/41f49c08-96e4-4c2d-abe3-8ac62923dbd9)
 
 # Ubuntu
 
