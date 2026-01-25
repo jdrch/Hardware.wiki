@@ -1467,9 +1467,13 @@ Restart the NFS server to load your changes: `# systemctl restart nfs-kernel-ser
 
 ### Client
 
-#### Terminal (Debian & Debian-based distros)
+#### Terminal (Debian)
 
-`# mount -t nfs -o nfsv4 ServerIPAddress:/PathToServerShare /LocalMountPath`
+`# mount -t nfs -o nfsv4 ServerIPAddressOrHostname:/PathToServerShare /LocalMountPath`
+
+#### Terminal (Kubuntu 24.04.03)
+
+`# mount -t nfs4 -o vers=4.2 ServerIPAddressOrHostname:/PathToServerShare /LocalMountPath`
 
 #### Terminal (openSUSE)
 
