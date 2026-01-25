@@ -1449,7 +1449,7 @@ Number FriendlyName         SerialNumber MediaType CanPool OperationalStatus Hea
 
 For v4:
 
-## Debian Stable Server, FreeBSD RELEASE Client
+## Debian Stable Server
 
 ### Server
 
