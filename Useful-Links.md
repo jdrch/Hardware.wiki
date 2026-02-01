@@ -1251,9 +1251,9 @@ How to keep your Windows installation healthy over the years without ever having
 * Multiboot. Aside from Boot Camp, Windows is neither developed nor tested for this
 * Be impatient, such as turning off your computer during an update unless it's stalled for literally 24 hours
 
-## Microsoft Update
+## Microsoft/Windows Update
 
-[Windows 10: How long will your next feature update take to install?](https://www.zdnet.com/article/windows-10-how-long-will-your-next-feature-update-take-to-install/) Answer: 7 minutes
+[Commands to run when experiencing errors](https://www.elevenforum.com/t/kb5074105-windows-11-cumulative-update-preview-build-26100-7705-24h2-and-26200-7705-25h2-jan-29.44188/post-703860)
 
 ## [[Pro for Workstations] and Enterprise] vs. Pro performance
 
