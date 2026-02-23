@@ -2453,10 +2453,11 @@ For the Ethernet, MoCA, and Powerline solutions: depending on your situation you
 
 # Windows 11
 
-* [Windows Insider Preview Downloads](https://www.microsoft.com/en-us/software-download/windowsinsiderpreviewiso)
 * [How to fix](https://answers.microsoft.com/en-us/windows/forum/all/quick-access-not-showing-in-navigation-pane-since/2a1f9e4e-cf3f-496f-8bbc-50cbe0494f93) Quick Access/File Explorer bookmarks being inaccessible
 * [How to remove hibernation file](https://superuser.com/a/1740288/264738)
+* [I got rid of Windows 11's annoying ads by changing these settings](https://www.xda-developers.com/disable-windows-11-ads-by-changing-these-settings/)
 * [Where to find the current desktop background](https://superuser.com/a/977582/264738)
+* [Windows Insider Preview Downloads](https://www.microsoft.com/en-us/software-download/windowsinsiderpreviewiso)
 
 ## How to install Windows 11 on unsupported hardware
 
