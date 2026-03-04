@@ -1596,6 +1596,7 @@ See [here](https://www.reddit.com/r/Android/comments/fr4j9t/on_compact_android_p
 
 * [How do I update Pi-hole?](https://discourse.pi-hole.net/t/how-do-i-update-pi-hole/249/13): `# pihole -up`
 * [How to get 3rd party apps to work with Pi-hole's API changes](https://pi-hole.net/blog/2022/11/17/upcoming-changes-authentication-for-more-api-endpoints-required/#page-content) - Change the URL or API path, but keep the API key in its corresponding field
+* [How to restart the entire application](https://mattdcollins.com/restart-pihole-without-a-reboot.html) - `# systemctl restart pihole-FTL`
 * [If FTL isn't running in the web console but has high CPU usage](https://discourse.pi-hole.net/t/pihole-ftl-using-all-my-cpu-and-breaks-all-internet-connectivity/15672/6?u=jdrch):
   * `# service pihole-FTL stop`
   * `# mv /etc/pihole/pihole-FTL.db /etc/pihole/pihole-FTL.db.old`
