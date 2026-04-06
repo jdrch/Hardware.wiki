@@ -615,6 +615,10 @@ Pretty much anything that requires `sudo` needs to be put here:
 
 [5.1 Virtual speaker setup](https://www.dolby.com/about/support/guide/speaker-setup-guides/5.1-virtual-speakers-setup-guide/)
 
+## Vision
+
+[Why lack of DolbyVision support on Samsung flagships doesn't matter](https://www.avforums.com/threads/samsung-s99h-qd-oled-tv-avf-review.2551324/post-33401552)
+
 # Downloading
 
 [How to search and download unpopular and old files on the internet](https://medium.com/@ValdikSS/how-to-search-and-download-unpopular-and-old-files-on-the-internet-e5947ef507ba)
