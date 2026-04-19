@@ -2456,6 +2456,10 @@ For the Ethernet, MoCA, and Powerline solutions: depending on your situation you
 4. Disable the process found in the above step
 5. Repeat Step 2. If the excessive DNS queries are gone, you've solved the problem
 
+#### wlan report
+
+Run in an elevated Terminal session: `netsh wlan show wlanreport`
+
 # Windows 11
 
 * [How to fix](https://answers.microsoft.com/en-us/windows/forum/all/quick-access-not-showing-in-navigation-pane-since/2a1f9e4e-cf3f-496f-8bbc-50cbe0494f93) Quick Access/File Explorer bookmarks being inaccessible
@@ -2495,7 +2499,13 @@ For the Ethernet, MoCA, and Powerline solutions: depending on your situation you
 
 ## How to find out where packages are installed
 
+### All packages
+
 `winget --info`
+
+### A specific package
+
+`winget list Package.Name --details`
 
 # WireGuard
 
