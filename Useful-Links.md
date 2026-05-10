@@ -580,6 +580,10 @@ Pretty much anything that requires `sudo` needs to be put here:
 
 [Nightly Windows 64-but builds](https://binary-factory.kde.org/view/Windows%2064-bit/job/Digikam_Nightly_win64/) - If you're having trouble installing the stable release on Windows, try this instead
 
+# Dirac Live
+
+[Tips](https://www.avsforum.com/threads/2021-onkyo-tx-rz50-owners-thread-nr7100-owners-welcome.3227263/post-63968555)
+
 # Discrimination
 
 [A Discrimination Report Card](https://bfi.uchicago.edu/insight/research-summary/a-discrimination-report-card/)
