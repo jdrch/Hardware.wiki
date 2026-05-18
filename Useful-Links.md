@@ -1808,6 +1808,20 @@ Unlike Unix-like OSes, which enclose an entire path containing spaces in quotes,
 * [Including and excluding files](https://restic.readthedocs.io/en/latest/040_backup.html#including-and-excluding-files)
 * [Scripting](https://restic.readthedocs.io/en/latest/075_scripting.html)
 
+## How to restore a file or folder
+
+Find the ID of the snapshot you want to restore from by listing snapshots:
+
+```
+# restic -p /Path/To/Repo/Password/File -r /Path/to/Repo snapshots
+```
+
+Then run:
+
+```
+restic -p /Path/To/Repo/Password/File -r /Path/to/Repo restore SnapshotID --target / --include /Full/Path/to/Folder/1 --include /Full/Path/to/Folder/2
+```
+
 # Right Wing
 
 [The genetic underpinnings of right-wing authoritarianism and social dominance orientation explain political attitudes beyond Big Five personality](https://onlinelibrary.wiley.com/doi/10.1111/jopy.12921)
@@ -2328,8 +2342,7 @@ All other things that do not fit into the above 3 categories
 
 # Volume Shadow Copy
 
-* [How to schedule it](http://itsimple.info/?p=258)
-  * Author made a mistake in the screenshots; [here's the correction](http://itsimple.info/?p=258#comment-912)
+* [How to schedule it](https://dev.to/jdrch/how-to-set-up-automatic-on-disk-snapshots-snapshot-rotation-pruning-on-the-latest-windows-11-1g18)
 * [Powershell commands & ReFS setup](https://superuser.com/a/1261589/264738)
 * [Shadow Explorer (shadow copies browsing tool)](https://www.shadowexplorer.com/downloads.html)
 
