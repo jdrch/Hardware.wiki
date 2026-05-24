@@ -1066,13 +1066,17 @@ Recreate initramfs: `update-initramfs -u -k all`
 * How to Restart KDE Plasma Desktop without Rebooting: `plasmashell --replace`
 * [How to show a persistent custom notification](https://www.reddit.com/r/kde/comments/if5oeb/notifications_from_script_not_saving_to_history/g2lvzvj/?utm_source=reddit&utm_medium=web2x&context=3): `notify-send -a CustomNotificationName -h "string:desktop-entry:org.kde.konsole" Custom2WordMessage`
 
-# KSysGuard
-
-[Explanation of memory usage as displayed, and workaround](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=245293)
-
 # KeePass
 
 [How to update plugins](https://keepass.info/help/v2/plugins.html)
+
+# Kodi
+
+[How to copy `advancedsettings.xml` from an SMB source to Kodi user data folder on Android TV 14](https://www.reddit.com/r/kodi/comments/1tm2ffy/guide_how_to_copy_advancedsettingsxml_from_an_smb/)
+
+# KSysGuard
+
+[Explanation of memory usage as displayed, and workaround](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=245293)
 
 # Latency
 
