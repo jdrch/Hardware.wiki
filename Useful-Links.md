@@ -193,6 +193,10 @@ You should find the driver download there. From what I've seen in various forum 
 * [The fine art of human prompt engineering: How to talk to a person like ChatGPT](https://arstechnica.com/information-technology/2024/04/the-fine-art-of-human-prompt-engineering-how-to-talk-to-a-person-like-chatgpt/)
 [Washington state judge blocks use of AI-enhanced video as evidence in possible first-of-its-kind ruling](https://www.nbcnews.com/news/us-news/washington-state-judge-blocks-use-ai-enhanced-video-evidence-rcna141932)
 
+# Audio sync
+
+[Lip Sync, OR Why Are Her Lips Still Moving After She's Stopped Talking?](https://bobpariseau.com/blog/2018/5/11/lip-sync-or-why-are-her-lips-still-moving-after-shes-stopped-talking)
+
 # Backup
 
 [Best practices for data protection](https://www.veeam.com/blog/best-practices-for-data-protection.html)
