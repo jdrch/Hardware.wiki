@@ -2486,6 +2486,10 @@ For the Ethernet, MoCA, and Powerline solutions: depending on your situation you
 
 Run in an elevated Terminal session: `netsh wlan show wlanreport`
 
+# WinDbg
+
+[How to Use Windows Debugger to Troubleshoot Bluescreens](https://www.dell.com/support/kbdoc/en-us/000149411/how-to-read-mini-dump-files)
+
 # Windows 11
 
 * [How to fix](https://answers.microsoft.com/en-us/windows/forum/all/quick-access-not-showing-in-navigation-pane-since/2a1f9e4e-cf3f-496f-8bbc-50cbe0494f93) Quick Access/File Explorer bookmarks being inaccessible
