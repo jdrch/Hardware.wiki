@@ -625,7 +625,8 @@ Pretty much anything that requires `sudo` needs to be put here:
 
 ## Vision
 
-[Why lack of DolbyVision support on Samsung flagships doesn't matter](https://www.avforums.com/threads/samsung-s99h-qd-oled-tv-avf-review.2551324/post-33401552)
+* [How to determine what kind of HDR (FEL, MEL, etc.) a file is](https://www.reddit.com/r/kodi/comments/1tmqkta/comment/oom77d9/)
+* [Why lack of DolbyVision support on Samsung flagships doesn't matter](https://www.avforums.com/threads/samsung-s99h-qd-oled-tv-avf-review.2551324/post-33401552)
 
 # Downloading
 
