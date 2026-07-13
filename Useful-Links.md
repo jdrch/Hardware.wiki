@@ -640,6 +640,12 @@ Pretty much anything that requires `sudo` needs to be put here:
 
 [Is the economic news becoming more negative, and does it matter for consumers?](https://www.brookings.edu/articles/is-the-economic-news-becoming-more-negative-and-does-it-matter-for-consumers/)
 
+# ELECOM
+
+## Mouse Assistant
+
+[How to get your custom settings to work](https://www.reddit.com/r/Trackballs/comments/1m1yu5p/comment/ox7i4hj/)
+
 # Electrical Engineering
 
 [A Plug-and-Play Microgrid for Rooftop Solar](https://spectrum.ieee.org/green-tech/solar/a-plugandplay-microgrid-for-rooftop-solar) - An excellent description of the power quality/power factor issues inherent in renewable energy sources, and how to overcome them
