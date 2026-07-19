@@ -1644,6 +1644,12 @@ Run:
 
 [Get podcasts RSS feed URLs](https://getrssfeed.com/)
 
+# PlexKodiConnect
+
+Do [this first](https://github.com/croneter/PlexKodiConnect/discussions/2243) before installing!!!
+
+* [How to report a bug](https://github.com/croneter/PlexKodiConnect/wiki/How-to-Report-A-Bug)
+
 # Politics
 
 ## US
