@@ -1893,6 +1893,10 @@ If you get the `already mounted or mount point busy.` error:
 
 Press `Meta` + `/` on a connected physical keyboard to bring up a comprehensive list
 
+# SanDisk
+
+[Steps to Get a Sandisk Warranty Replacement for a Product, Power Supply, or USB Cable](https://support-en.sandisk.com/app/answers/detailweb/a_id/10336)
+
 # Scheduled Tasks
 
 * How to fix `Task Start Failed` & `Launch Failure` errors
