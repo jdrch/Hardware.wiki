@@ -1540,6 +1540,10 @@ Needs the following line:
 
 [Keyboard and mouse](https://github.com/jarun/nnn#keyboard-and-mouse)
 
+# Noctua
+
+[Why does it take so long to release black fan versions?](https://www.noctua.at/en/expertise/blog/how-can-it-take-so-long-to-release-black-fan-versions)
+
 # NTFS
 
 * [Copying NTFS permissions between folders](https://confidentialfiles.wordpress.com/2014/03/13/copying-ntfs-permissions-between-folders/)
