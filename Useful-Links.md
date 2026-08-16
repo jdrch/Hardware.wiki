@@ -1601,6 +1601,12 @@ Combine the below to set up:
 
 [Passkeys: A Shattered Dream](https://fy.blackhats.net.au/blog/2024-04-26-passkeys-a-shattered-dream/)
 
+# PC Building
+
+## AIO Radiators
+
+[Where should I install my AIO radiator (top vs. front/side)?](https://www.noctua.at/en/expertise/guides/where-should-i-install-my-aio-radiator-top-vs-front-side)
+
 # PCI-Express
 
 [NVIDIA GeForce RTX 5090 PCI-Express Scaling](https://www.techpowerup.com/review/nvidia-geforce-rtx-5090-pci-express-scaling/single-page.html)
