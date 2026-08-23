@@ -1173,6 +1173,10 @@ If the mouse wheel scroll functionality randomly stops working, disable smooth s
 
 [Memory Bandwidth Napkin Math](https://www.forrestthewoods.com/blog/memory-bandwidth-napkin-math/)
 
+# MicroSD Cards
+
+[On the Capacity, Performance, and Reliability of microSD Cards](https://www.bahjeez.com/the-great-microsd-card-survey/)
+
 # Microsoft Excel
 
 [Try LAMBDA: Custom functions without code](https://insider.office.com/en-us/blog/lambda-excel-custom-functions)
