@@ -1262,15 +1262,17 @@ How to keep your Windows installation healthy over the years without ever having
 * Ensure the latest *stable* BIOS and driver releases are installed. You can subscribe to email or RSS notifications from many OEMs
 * Install updates as soon as they are offered for your PC
 * Ensure the latest application releases are installed
-* Be patient
+* Use UniGetUI or a similar app to keep your stack fully updated
+* Be patient <- Turning off or force restarting a PC during an update is a great way to damage your installation
 
 ### Don't
 
-* Run unsupported configurations
-* Edit the Windows registry directly unless it's for a mission critical feature
+* Run unsupported configurations. Examples include moving `\Users` or `\Program Files` from `C:\`
+* Directly edit the Windows registry directly unless it's for a mission critical feature
 * Enable optional features (under `Turn Windows Features On or Off`) unless they are mission critical
 * Install beta drivers unless they are mission critical or they address a mission critical bug
-* Use Windows customizers
+* Use 3rd Windows customizers
+* Debloat. The proper way to reduce your Windows resource usage is by managing 3rd party Startup items, Services, and Scheduled Tasks 
 * Force updates on machines for whom the update hasn't been offered via Microsoft Update
 * Delete your recovery partition
 * Multiboot. Aside from Boot Camp, Windows is neither developed nor tested for this
